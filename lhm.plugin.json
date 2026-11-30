@@ -722,6 +722,20 @@
       "mimeType": "application/json"
     },
     {
+      "name": "google_finance_window",
+      "title": "google_finance: allowed window values",
+      "uri": "hasdata://google_finance/window",
+      "description": "All 8 accepted values of `window` (Time range of the price chart in `graph`.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "google_finance_hl",
+      "title": "google_finance: allowed hl values",
+      "uri": "hasdata://google_finance/hl",
+      "description": "All 159 accepted values of `hl` (The two-letter language code for the language you want to use for the search.)",
+      "mimeType": "application/json"
+    },
+    {
       "name": "google_images_domain",
       "title": "google_images: allowed domain values",
       "uri": "hasdata://google_images/domain",
@@ -1037,6 +1051,41 @@
       "mimeType": "application/json"
     },
     {
+      "name": "indeed_datePosted",
+      "title": "indeed: allowed datePosted values",
+      "uri": "hasdata://indeed/datePosted",
+      "description": "All 4 accepted values of `datePosted` (Returns only jobs posted within the given number of days.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "indeed_remoteType",
+      "title": "indeed: allowed remoteType values",
+      "uri": "hasdata://indeed/remoteType",
+      "description": "All 2 accepted values of `remoteType` (Returns only remote (`remote`) or hybrid (`hybrid`) jobs. In the US, Indeed ties fully remote jobs to the country rather than a city, so use a country-wide location such as `United States`: with a city, Indeed returns few or no remote jobs.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "monitoring_status",
+      "title": "monitoring: allowed status values",
+      "uri": "hasdata://monitoring/status",
+      "description": "All 2 accepted values of `status` ()",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "monitoring_sort",
+      "title": "monitoring: allowed sort values",
+      "uri": "hasdata://monitoring/sort",
+      "description": "All 4 accepted values of `sort` ()",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "monitoring_direction",
+      "title": "monitoring: allowed direction values",
+      "uri": "hasdata://monitoring/direction",
+      "description": "All 2 accepted values of `direction` ()",
+      "mimeType": "application/json"
+    },
+    {
       "name": "redfin_type",
       "title": "redfin: allowed type values",
       "uri": "hasdata://redfin/type",
@@ -1254,6 +1303,48 @@
       "mimeType": "application/json"
     },
     {
+      "name": "tripadvisor_domain",
+      "title": "tripadvisor: allowed domain values",
+      "uri": "hasdata://tripadvisor/domain",
+      "description": "All 49 accepted values of `domain` (Tripadvisor domain to use. The domain sets the language of the results. Default is `www.tripadvisor.com`.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tripadvisor_sortBy",
+      "title": "tripadvisor: allowed sortBy values",
+      "uri": "hasdata://tripadvisor/sortBy",
+      "description": "All 2 accepted values of `sortBy` (Review order.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tripadvisor_rating__",
+      "title": "tripadvisor: allowed rating__ values",
+      "uri": "hasdata://tripadvisor/rating__",
+      "description": "All 5 accepted values of `rating__` (Only reviews with these ratings. Multiple values are combined with OR.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tripadvisor_month__",
+      "title": "tripadvisor: allowed month__ values",
+      "uri": "hasdata://tripadvisor/month__",
+      "description": "All 12 accepted values of `month__` (Only reviews of visits in these months (1 = January). Multiple values are combined with OR.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tripadvisor_typeOfVisit__",
+      "title": "tripadvisor: allowed typeOfVisit__ values",
+      "uri": "hasdata://tripadvisor/typeOfVisit__",
+      "description": "All 5 accepted values of `typeOfVisit__` (Only reviews of these trip types. Multiple values are combined with OR.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tripadvisor_type",
+      "title": "tripadvisor: allowed type values",
+      "uri": "hasdata://tripadvisor/type",
+      "description": "All 6 accepted values of `type` (Limits results to one type. `all` mixes destinations, hotels, restaurants and things to do; `forums` returns forum topics instead of places.)",
+      "mimeType": "application/json"
+    },
+    {
       "name": "walmart_domain",
       "title": "walmart: allowed domain values",
       "uri": "hasdata://walmart/domain",
@@ -1299,7 +1390,7 @@
       "name": "web_scraping_proxyCountry",
       "title": "web_scraping: allowed proxyCountry values",
       "uri": "hasdata://web_scraping/proxyCountry",
-      "description": "All 13 accepted values of `proxyCountry` (Optional proxy country code.)",
+      "description": "All 14 accepted values of `proxyCountry` (Optional proxy country code.)",
       "mimeType": "application/json"
     },
     {
@@ -1320,7 +1411,7 @@
       "name": "yelp_domain",
       "title": "yelp: allowed domain values",
       "uri": "hasdata://yelp/domain",
-      "description": "All 41 accepted values of `domain` (Yelp domain to use. Default is `www.yelp.com`.)",
+      "description": "All 40 accepted values of `domain` (Yelp domain to use. Default is `www.yelp.com`.)",
       "mimeType": "application/json"
     },
     {
@@ -1883,7 +1974,7 @@
     {
       "name": "hasdata_amazon_search_getSearchResults",
       "title": "amazon_search: GET /",
-      "description": "Get Amazon Search Results\n\nRuns a keyword search on a chosen Amazon domain with pagination, delivery zip/location scoping, and sort order (featured, price low-to-high, price high-to-low, avg-customer-review, newest). Returns the organic results list with ASIN, title, thumbnail, product URL, price and list price, currency, star rating, review count, Prime/sponsored flags, and position. Use for SERP monitoring, keyword/share-of-shelf tracking, competitor discovery, ASIN harvesting to feed downstream product/reviews endpoints, and building product-research or price-comparison agents.",
+      "description": "Get Amazon Search Results\n\nRuns a keyword search on a chosen Amazon domain with pagination, delivery zip/location scoping, and sort order (featured, price low-to-high, price high-to-low, avg-customer-review, newest). Returns the organic results list with ASIN, title, thumbnail, product URL, price and list price, currency, star rating, review count, Prime/sponsored flags, and position, plus a `searchInformation` block with the echoed `query`, a `noResults` flag that is true when Amazon matched nothing, and the displayed total count. Use for SERP monitoring, keyword/share-of-shelf tracking, competitor discovery, ASIN harvesting to feed downstream product/reviews endpoints, and building product-research or price-comparison agents.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -2520,7 +2611,7 @@
     {
       "name": "hasdata_booking_search_getBookingSearchResults",
       "title": "booking_search: GET /",
-      "description": "Get Booking Search Results\n\nSearches Booking.com for accommodations by destination keyword and stay dates (`checkInDate` / `checkOutDate`) with guest composition (rooms, adults, children with ages) and rich filtering: property type, star rating, review score, hotel and room facilities, distance from center, reservation policy, bed preference, travel group, online payment, accessibility, plus optional price range and bedroom/bathroom counts. Pagination is page-based with 25 results per page; locale is controlled by `language` and `currency`. Returns each hotel's `hotelId`, title and Booking URL, location info (city, address, coordinates, distance to center / nearest beach), policies (free cancellation, no prepayment, child/pet stays), price (per stay, before discount, discount, currency), rating, review summary and main photo. Use to power travel-planning agents, OTA price/inventory monitoring, hotel competitor analysis, lead-generation in the hospitality vertical, or to feed `hotelId` / URL into the Booking Place endpoint for full property details.",
+      "description": "Get Booking Search Results\n\nSearches Booking.com for accommodations by destination keyword and stay dates (`checkInDate` / `checkOutDate`) with guest composition (rooms, adults, children with ages) and rich filtering: property type, star rating, review score, hotel and room facilities, distance from center, reservation policy, bed preference, travel group, online payment, accessibility, plus optional price range and bedroom/bathroom counts. Each page returns 25 results. To page through a destination, take `pagination.nextPageToken` from the response and pass it back as `nextPageToken` on the next call. The legacy `page` parameter still works but, on large destinations, returns duplicate properties across pages, so `nextPageToken` is preferred. Locale is controlled by `language` and `currency`. Returns each hotel's `hotelId`, title and Booking URL, location info (city, address, coordinates, distance to center / nearest beach), policies (free cancellation, no prepayment, child/pet stays), price (per stay, before discount, discount, currency), rating, review summary and main photo. Use to power travel-planning agents, OTA price/inventory monitoring, hotel competitor analysis, lead-generation in the hospitality vertical, or to feed `hotelId` / URL into the Booking Place endpoint for full property details.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -2841,9 +2932,13 @@
             "type": "string",
             "description": "Currency of the prices returned in the response. Use `hotelCurrency` to keep each property's native currency. Provide one exact documented value (52 allowed), e.g. `hotelCurrency`, `usd`."
           },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Recommended way to paginate. Omit it on the first request; the response returns `pagination.nextPageToken`, which you pass back here to fetch the next page. When a successful response omits the token, the last page has been reached. If a token has expired, the request fails with an error — start again without `nextPageToken`."
+          },
           "page": {
             "type": "number",
-            "description": "Page number of the search results. Booking.com returns 25 results per page; pass `2` for results 26–50, `3` for 51–75, etc."
+            "description": "Legacy pagination. Booking.com returns 25 results per page; pass `2` for results 26–50, `3` for 51–75, etc. On large destinations this returns duplicate properties across pages — use `nextPageToken` instead. Ignored when `nextPageToken` is provided."
           }
         },
         "required": [
@@ -2879,7 +2974,7 @@
     {
       "name": "hasdata_chatgpt_chat_getChatgptAnswer",
       "title": "chatgpt_chat: GET /",
-      "description": "Get ChatGPT Answer\n\nSends a prompt to ChatGPT anonymously and returns the answer as markdown text, plus every web source ChatGPT consulted with its domain, page title, snippet, publication date and thumbnail, the links rendered inside the answer, the conversation title ChatGPT generated, the model that answered, and whether a web search was used. The language of the answer follows the prompt — write the prompt in the language you want back, or ask for one in it. Set the frame of reference for words like \"today\" with timezone. Each request is a fresh conversation with no memory of earlier ones. Use to answer questions with cited sources, to ground an agent or RAG pipeline in ChatGPT's web-search results, to summarise current events with their sources, or to build datasets of model answers.",
+      "description": "Get ChatGPT Answer\n\nSends a prompt to ChatGPT anonymously and returns the answer as markdown text, plus every web source ChatGPT consulted with its domain, page title, snippet, publication date and thumbnail, the links rendered inside the answer, the conversation title ChatGPT generated, the model that answered, and whether a web search was used. The language of the answer follows the prompt — write the prompt in the language you want back, or ask for one in it. Set where the user is with lat and lon (a point in a city of the target country) — ChatGPT localizes the answer and its web sources to it, and the applied point is returned in conversation.location; without them the answer is localized by the connection's IP, usually the United States. Each request is a fresh conversation with no memory of earlier ones. Use to answer questions with cited sources, to ground an agent or RAG pipeline in ChatGPT's web-search results, to summarise current events with their sources, or to build datasets of model answers.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -2887,9 +2982,13 @@
             "type": "string",
             "description": "The question or instruction to send to ChatGPT, up to 8000 characters. A prompt that asks about recent events makes ChatGPT search the web and return sources; a general-knowledge prompt is answered from the model alone. The prompt also decides the language of the answer — write it in the language you want back, or ask for one explicitly (\"Antworte auf Deutsch\")."
           },
-          "timezone": {
-            "type": "string",
-            "description": "IANA time zone name, for example `America/Chicago` or `Europe/Berlin`. It sets what ChatGPT treats as the current date and time, which matters for prompts that say \"today\", \"this week\" or \"latest\"."
+          "lat": {
+            "type": "number",
+            "description": "GPS latitude of the user's location. Requires `lon`."
+          },
+          "lon": {
+            "type": "number",
+            "description": "GPS longitude of the user's location. Requires `lat`."
           }
         },
         "required": [
@@ -3177,6 +3276,51 @@
       }
     },
     {
+      "name": "hasdata_gemini_chat_getGeminiAnswer",
+      "title": "gemini_chat: GET /",
+      "description": "Get Google Gemini Answer\n\nSends a prompt to Google Gemini anonymously and returns the markdown answer plus cited web sources (domain, title, snippet, cited text, favicon), inline images (source page, thumbnail, alt), the detected model, answer language, whether a web search ran, and a subsequentRequestToken. The answer language follows the prompt and hl. Pass the subsequentRequestToken from a previous answer to continue that conversation; omit it to start fresh. Use for cited answers, RAG grounding, AI-visibility monitoring or model-answer datasets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": {
+            "type": "string",
+            "description": "The question or instruction to send to Google Gemini, up to 8000 characters. A prompt that asks about recent events makes Gemini search the web and return sources; a general-knowledge prompt is answered from the model alone. The prompt also decides the language of the answer — write it in the language you want back, or ask for one explicitly."
+          },
+          "hl": {
+            "type": "string",
+            "description": "Interface language for the answer, as a BCP-47 locale such as `en-US` or `de-DE`. The answer language also follows the language of the prompt."
+          },
+          "subsequentRequestToken": {
+            "type": "string",
+            "description": "Token returned in a previous answer as `subsequentRequestToken`. Pass it back to continue that conversation, so Gemini answers the new prompt with the earlier turns in context. Omit it to start a fresh conversation."
+          }
+        },
+        "required": [
+          "prompt"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_glassdoor_job_getJobDetails",
       "title": "glassdoor_job: GET /",
       "description": "Get GlassDoor Job Details\n\nFetches a Glassdoor job posting by its vacancy URL. Returns job title, company name and rating, location, salary estimate, posted date, full job description, and qualifications/benefits. Use for ATS ingestion, job aggregators, comp benchmarking, enrichment of company profiles, and feeding descriptions into LLM matching or resume-tailoring pipelines.",
@@ -3322,6 +3466,61 @@
         "required": [
           "keyword",
           "location"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_google_finance_finance_getGoogleFinanceQuote",
+      "title": "google_finance_finance: GET /",
+      "description": "Get Google Finance Quote\n\nFetches one Google Finance quote by ticker (`q` as Google Finance writes it: `GOOGL:NASDAQ` for stocks and ETFs, `.INX:INDEXSP` for indexes, `VFIAX:MUTF` for mutual funds, `GCW00:COMEX` for futures, `EUR-USD` for currencies, `BTC-USD` for crypto). Returns `summary` (name, ticker, exchange, asset type, price as displayed and as a number, currency, previous close, price movement, quote time, and the pre-market/after-hours quote when Google shows one), `graph` price points with ISO dates and volume for the `window` time range (1D, 5D, 1M, 6M, YTD, 1Y, 5Y, MAX), `knowledgeGraph` key stats and company profile, `newsResults`, `financials` (income statement, balance sheet and cash flow for the last 8 quarters and every reported year, with year-over-year change), `discoverMore` related tickers, and `markets` index, currency, crypto and futures overviews. Every ticker carries a `hasdataLink` to fetch it with this API. An unknown ticker returns `suggestions` of matching tickers instead. Use it for price monitoring, portfolio dashboards, fundamentals research and market datasets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "Ticker as Google Finance writes it, e.g. `GOOGL:NASDAQ`, `.INX:INDEXSP`, `EUR-USD` or `BTC-USD`. An unknown ticker returns `suggestions`."
+          },
+          "window": {
+            "type": "string",
+            "enum": [
+              "1D",
+              "5D",
+              "1M",
+              "6M",
+              "YTD",
+              "1Y",
+              "5Y",
+              "MAX"
+            ],
+            "description": "Time range of the price chart in `graph`."
+          },
+          "hl": {
+            "type": "string",
+            "description": "The two-letter language code for the language you want to use for the search. Provide one exact documented value (159 allowed), e.g. `af`, `ak`."
+          }
+        },
+        "required": [
+          "q"
         ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
@@ -4307,6 +4506,18 @@
           "uule": {
             "type": "string",
             "description": "The encoded location parameter."
+          },
+          "lat": {
+            "type": "number",
+            "description": "GPS latitude for the search origin."
+          },
+          "lon": {
+            "type": "number",
+            "description": "GPS longitude for the search origin."
+          },
+          "radius": {
+            "type": "number",
+            "description": "Radius around the search origin in meters."
           },
           "domain": {
             "type": "string",
@@ -5467,7 +5678,7 @@
     {
       "name": "hasdata_indeed_listing_getJobListings",
       "title": "indeed_listing: GET /",
-      "description": "Get Indeed Job Listings\n\nSearches Indeed job listings by keyword and location with sort (relevance/date), country domain targeting, and offset-based pagination (start). Returns an array of jobs with title, company, location, salary, posted date, and job URL for the requested page. Use for job-market dashboards, role/geo hiring-trend analysis, sourcing pipelines, and generating URL lists to feed into the Indeed Job endpoint.",
+      "description": "Get Indeed Job Listings\n\nSearches Indeed job listings by keyword and location with sort (relevance/date), country domain targeting, date-posted (1/3/7/14 days) and remote/hybrid filters. For pagination, pass the pagination.nextPage returned by the previous page back as the nextPage parameter. Indeed reranks a query differently on each request, so continuing by nextPage keeps the same ranking and returns a page that does not repeat or skip jobs, whereas the offset-based start parameter can return duplicates or miss jobs across pages. Returns an array of jobs with title, company, location, salary, posted date, job URL, sponsored flag, and jobKey (Indeed's stable job id, the only reliable dedup key for sponsored postings) for the requested page. With sponsoredOnly the request exits from the domain's country, where Indeed serves Canadian searches as sponsored postings. Use for job-market dashboards, role/geo hiring-trend analysis, sourcing pipelines, and generating URL lists to feed into the Indeed Job endpoint.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -5491,9 +5702,35 @@
             "type": "string",
             "description": "The domain of the Indeed site (optional). Provide one exact documented value (62 allowed), e.g. `ar.indeed.com`, `au.indeed.com`."
           },
+          "sponsoredOnly": {
+            "type": "boolean",
+            "description": "When enabled, the request is made in a way that returns more sponsored listings. Defaults to false."
+          },
+          "datePosted": {
+            "type": "number",
+            "enum": [
+              1,
+              3,
+              7,
+              14
+            ],
+            "description": "Returns only jobs posted within the given number of days."
+          },
+          "remoteType": {
+            "type": "string",
+            "enum": [
+              "remote",
+              "hybrid"
+            ],
+            "description": "Returns only remote (`remote`) or hybrid (`hybrid`) jobs. In the US, Indeed ties fully remote jobs to the country rather than a city, so use a country-wide location such as `United States`: with a city, Indeed returns few or no remote jobs."
+          },
+          "nextPage": {
+            "type": "string",
+            "description": "The recommended way to paginate. To fetch the next page, pass the `pagination.nextPage` value from the previous response to preserve the ranking order of the search results. When `nextPage` is passed, the `start` parameter is ignored."
+          },
           "start": {
             "type": "number",
-            "description": "The starting index of the results to retrieve (optional)."
+            "description": "The starting index of the results to retrieve from a single page. For ranked data spanning multiple pages, we recommend using only `nextPage`."
           }
         },
         "required": [
@@ -5525,7 +5762,7 @@
     {
       "name": "hasdata_instagram_comments_getInstagramComments",
       "title": "instagram_comments: GET /",
-      "description": "Get Instagram Comments\n\nFetches the comments on a public Instagram post or reel from its URL (`/p/`, `/reel/` or `/tv/` links, with or without the username segment). The first page returns the post (id, shortcode, caption, hashtags, mentions, likes and comments counts, owner, display image, images, video URL, DASH manifest, hasAudio flag, tagged location, and every carousel item as childPosts) plus the first comments; with includeMusic=true the post also carries music (audioId, artistName, songName) for the reel's licensed track or original sound; later pages return comments only. Each comment has text, timestamp, like count, reply count, and owner (username, verified flag, profile picture, hasdataLink to the profile endpoint). Supports token-based pagination via nextPageToken. Instagram sizes pages server-side (about 10 to 15 comments). Use for sentiment analysis, engagement research, or building comment datasets from posts discovered via the posts API, whose items carry a hasdataLink to this endpoint.",
+      "description": "Get Instagram Comments\n\nFetches the comments on a public Instagram post or reel from its URL (`/p/`, `/reel/` or `/tv/` links, with or without the username segment). The first page returns the post (id, shortcode, caption, hashtags, mentions, likes and comments counts, owner, hasdataReelsLink to the reels endpoint for the owner, display image, images, video URL, DASH manifest, hasAudio flag, tagged location, and every carousel item as childPosts) plus the first comments; with includeMusic=true the post also carries music (audioId, artistName, songName) for the reel's licensed track or original sound; later pages return comments only. Each comment has text, timestamp, like count, reply count, and owner (username, verified flag, profile picture, hasdataLink to the profile endpoint). Supports token-based pagination via nextPageToken. Instagram sizes pages server-side (about 10 to 15 comments). Use for sentiment analysis, engagement research, or building comment datasets from posts discovered via the posts API, whose items carry a hasdataLink to this endpoint.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -5570,7 +5807,7 @@
     {
       "name": "hasdata_instagram_posts_getInstagramPosts",
       "title": "instagram_posts: GET /",
-      "description": "Get Instagram Posts\n\nFetches the latest posts of a public Instagram account by username (handle) and returns each post with caption, hashtags, mentions, image URL, and publish date. Supports token-based pagination via nextPageToken to walk older posts. Use to monitor competitor content, track engagement of creator posts, or build datasets of account content for vetting and analytics.",
+      "description": "Get Instagram Posts\n\nFetches the latest posts of a public Instagram account by username (handle) and returns each post with caption, hashtags, mentions, like and comment counts, image and video URLs, and timestamp; play counts are not included. Supports token-based pagination via nextPageToken to walk older posts. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of posts. Use to monitor competitor content, track engagement of creator posts, or build datasets of account content for vetting and analytics.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -5580,7 +5817,7 @@
           },
           "limit": {
             "type": "number",
-            "description": "The maximum number of posts to retrieve per request. Defaults to 12."
+            "description": "The maximum number of posts to retrieve per request, up to 12. Defaults to 12."
           },
           "nextPageToken": {
             "type": "string",
@@ -5615,7 +5852,7 @@
     {
       "name": "hasdata_instagram_profile_getInstagramProfile",
       "title": "instagram_profile: GET /",
-      "description": "Get Instagram Profile\n\nFetches a public Instagram profile by username (handle) and returns full name, biography, external link, profile picture URL, followers count, following count, and verified/private flags. Use to enrich CRM/lead records, verify influencer reach before outreach, monitor competitor accounts, or build datasets of creator metadata for vetting and analytics.",
+      "description": "Get Instagram Profile\n\nFetches a public Instagram profile by username (handle) and returns full name, biography, external link, profile picture URL, followers count, following count, and verified/private flags. Public profiles also carry hasdataReelsLink to the reels endpoint for the same handle (private accounts get none). Use to enrich CRM/lead records, verify influencer reach before outreach, monitor competitor accounts, or build datasets of creator metadata for vetting and analytics.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -5634,6 +5871,887 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_instagram_reels_getInstagramReels",
+      "title": "instagram_reels: GET /",
+      "description": "Get Instagram Reels\n\nFetches the Reels of a public Instagram account by username (handle), in Reels tab order (newest first, collab reels included), and returns each reel with play, like and comment counts, caption, hashtags, mentions, cover image, video URL, owner, tagged users, and timestamp. Each reel carries a hasdataLink to the comments endpoint. Supports token-based pagination via nextPageToken to walk older reels. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of reels. Use to track reel performance (plays) of creators and competitors, or to build datasets of short-form video content; use the posts API for photos and carousels.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "The Instagram username of the account whose reels you want to scrape, without the `@` symbol."
+          },
+          "limit": {
+            "type": "number",
+            "description": "The maximum number of reels to retrieve per request, up to 12. Defaults to 12."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Defines the next page token. It is used for retrieving the next page results. Use the `nextPageToken` value returned by the previous response."
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_createMonitor",
+      "title": "monitoring_monitors: POST /monitors",
+      "description": "Create a monitor\n\nCreates a monitor for one endpoint with one or more resources (the params of each request, as listEndpoints describes them), the fields to track, a schedule (a preset like 24h, or a cron with timezone) and optional delivery (webhook URL, email recipients) and goal (what matters, judged by AI). The first check is queued at once; poll getMonitor or listChanges. Checks cost the underlying API's credits.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Optional; without it the first resource names the monitor."
+          },
+          "endpoint": {
+            "type": "string",
+            "description": "One of the ids from listEndpoints, e.g. `amazon_product`, `google_serp`, `web_scraping`."
+          },
+          "resources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "params": {
+                  "type": "object",
+                  "additionalProperties": {},
+                  "description": "The request params, e.g. `{ \"asin\": \"B0CHX3QBCH\" }` or `{ \"url\": \"https://example.com\" }`."
+                }
+              },
+              "required": [
+                "params"
+              ],
+              "additionalProperties": false
+            },
+            "description": "One request per resource; up to the workspace's concurrency limit."
+          },
+          "sharedParams": {
+            "type": "object",
+            "additionalProperties": {},
+            "description": "Params set once for every resource; for Web Scraping, `aiExtractRules` (a JSON schema of what to extract from each page)."
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Dot-separated names into the response, e.g. `product.price.currentPrice` or `properties`."
+                },
+                "list": {
+                  "type": "object",
+                  "properties": {
+                    "keys": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "description": "Item fields that identify an item, e.g. `[\"id\"]`; empty to match items by their content."
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "description": "Item fields to compare, e.g. `[\"price\", \"status\"]`; empty to compare whole items."
+                    }
+                  },
+                  "required": [
+                    "keys",
+                    "fields"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "path"
+              ],
+              "additionalProperties": false,
+              "description": "A path into the response to compare. Without `list` the value at the path is compared as is. With `list` the value is a list of objects: `keys` names the item fields that tell items apart (none: by their content), `fields` the item fields to compare (none: the whole item). A list with keys reports added, removed and changed items; without keys, added and removed only.\n"
+            },
+            "description": "The fields to track; omit for the endpoint's defaults, send `[]` to compare the whole response."
+          },
+          "goal": {
+            "type": "string",
+            "description": "What matters, in plain words; with it every change is judged by AI and the verdict is stored on the result (2 credits per judged change)."
+          },
+          "schedule": {
+            "type": "object",
+            "properties": {
+              "preset": {
+                "type": "string",
+                "enum": [
+                  "5m",
+                  "15m",
+                  "1h",
+                  "6h",
+                  "24h",
+                  "7d"
+                ]
+              },
+              "cron": {
+                "type": "string"
+              },
+              "timezone": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false,
+            "description": "A preset, or a cron expression with a timezone; 24h by default. The minimum interval is 5 minutes."
+          },
+          "delivery": {
+            "type": "object",
+            "properties": {
+              "webhook": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "url": {
+                        "type": "string"
+                      },
+                      "secret": {
+                        "type": "string",
+                        "description": "8 to 256 characters; requests are signed with `X-HasData-Signature: sha256=HMAC(secret, \"<timestamp>.<body>\")`."
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "email": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "to": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "additionalProperties": false,
+            "description": "Where changes go; the feed always has them."
+          }
+        },
+        "required": [
+          "endpoint",
+          "resources"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_deleteMonitor",
+      "title": "monitoring_monitors: DELETE /monitors/{id}",
+      "description": "Delete a monitor\n\nDeletes a monitor by id. It stops being checked and disappears from lists.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_getCheck",
+      "title": "monitoring_monitors: GET /monitors/{id}/checks/{checkId}",
+      "description": "Get a check\n\nReturns a check by id with its status (queued, running, done, failed), credits spent and one result per resource: baseline, unchanged, changed (with diff, patch and judge verdict) or error.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "checkId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "checkId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_getMonitor",
+      "title": "monitoring_monitors: GET /monitors/{id}",
+      "description": "Get a monitor\n\nReturns one monitor by id: endpoint, resources with their params, tracked fields, schedule with the next run, status and pause reason, delivery settings, and activity (last check, last change, credits spent).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_getSnapshot",
+      "title": "monitoring_monitors: GET /monitors/{id}/resources/{resourceId}/snapshot",
+      "description": "Latest snapshot of a resource\n\nReturns the latest snapshot of one resource of a monitor: the tracked fields as they were in the last check, in the shape of the API response (markdown for Web Scraping without extraction rules). Use it to read the current state of what is being watched.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "resourceId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "resourceId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_listChanges",
+      "title": "monitoring_monitors: GET /monitors/changes",
+      "description": "Changes feed\n\nThe feed of changes across all monitors of the workspace. Poll forward with `after` (the cursor from the previous call, oldest first) to pick up what is new; without it the newest come first. Each item is one resource of one check with its diff, unified patch and, when the monitor has a goal, the AI judge's verdict. `matters=true` keeps only changes the judge found relevant.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "after": {
+            "type": "number",
+            "description": "Return changes with an id above this one, oldest first; pass `nextCursor` back to keep polling."
+          },
+          "before": {
+            "type": "number",
+            "description": "Page back from this id, newest first."
+          },
+          "limit": {
+            "type": "number"
+          },
+          "matters": {
+            "type": "boolean",
+            "description": "Only changes the AI judge marked as mattering for the monitor's goal."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_listEndpoints",
+      "title": "monitoring_monitors: GET /monitors/endpoints",
+      "description": "List monitorable endpoints\n\nLists the HasData APIs a monitor can watch (most scraping APIs, e.g. SERP, Maps, Amazon, Zillow, Web Scraping). For each one returns the allowed resource params, required ones, enum options, defaults, typical credits per request, and the suggested and default tracked fields. Call this before createMonitor to pick the endpoint id, build valid resource params and choose fields.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_listMonitorChanges",
+      "title": "monitoring_monitors: GET /monitors/{id}/changes",
+      "description": "Changes of a monitor\n\nThe changes of one monitor, newest first, or oldest first after a cursor; same shape and cursor as listChanges.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "after": {
+            "type": "number"
+          },
+          "before": {
+            "type": "number"
+          },
+          "limit": {
+            "type": "number"
+          },
+          "matters": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_listMonitors",
+      "title": "monitoring_monitors: GET /monitors",
+      "description": "List monitors\n\nLists the workspace's monitors with their resources, schedule, status and activity (last check, last change, credits spent). Filter by status or endpoint, search by name or resource params, sort by created, lastChange, lastCheck or name.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "number"
+          },
+          "perPage": {
+            "type": "number"
+          },
+          "q": {
+            "type": "string",
+            "description": "Matches the name or any resource's params, e.g. a URL or an ASIN."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "active",
+              "paused"
+            ]
+          },
+          "endpoint": {
+            "type": "string"
+          },
+          "sort": {
+            "type": "string",
+            "enum": [
+              "created",
+              "lastChange",
+              "lastCheck",
+              "name"
+            ]
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "asc",
+              "desc"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_pauseMonitor",
+      "title": "monitoring_monitors: POST /monitors/{id}/pause",
+      "description": "Pause a monitor\n\nPauses a monitor: no scheduled checks run until resumeMonitor. Manual checks still work.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_resumeMonitor",
+      "title": "monitoring_monitors: POST /monitors/{id}/resume",
+      "description": "Resume a monitor\n\nResumes a paused monitor, whether paused by the user, for lack of credits or after repeated failures; the next run is scheduled from now.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_runCheck",
+      "title": "monitoring_monitors: POST /monitors/{id}/check",
+      "description": "Check now\n\nRuns a check of a monitor right away, for all its resources or only the listed ones. Answers 202 with the queued check; poll getCheck with its id until status is done or failed, then read results. Costs the API's credits per resource.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "resourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Check only these resources of the monitor; omit for all of them."
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_monitoring_monitors_updateMonitor",
+      "title": "monitoring_monitors: PUT /monitors/{id}",
+      "description": "Update a monitor\n\nUpdates a monitor; send only what changes (name, sharedParams, resources, fields, goal, schedule, delivery). Resources are matched by their params, so one sent again keeps its id and history, new params make a new resource that is checked at once, and resources left out are deleted. Changed shared params trigger a check of every resource; changed tracked fields rebuild the baseline from the saved responses for free.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "resources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "params": {
+                  "type": "object",
+                  "additionalProperties": {}
+                }
+              },
+              "required": [
+                "params"
+              ],
+              "additionalProperties": false
+            },
+            "description": "The monitor's resources, matched by their params. A resource sent again keeps its id and history, new params make a new resource, and resources left out are deleted."
+          },
+          "sharedParams": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": {}
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "description": "Dot-separated names into the response, e.g. `product.price.currentPrice` or `properties`."
+                    },
+                    "list": {
+                      "type": "object",
+                      "properties": {
+                        "keys": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Item fields that identify an item, e.g. `[\"id\"]`; empty to match items by their content."
+                        },
+                        "fields": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          },
+                          "description": "Item fields to compare, e.g. `[\"price\", \"status\"]`; empty to compare whole items."
+                        }
+                      },
+                      "required": [
+                        "keys",
+                        "fields"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [
+                    "path"
+                  ],
+                  "additionalProperties": false,
+                  "description": "A path into the response to compare. Without `list` the value at the path is compared as is. With `list` the value is a list of objects: `keys` names the item fields that tell items apart (none: by their content), `fields` the item fields to compare (none: the whole item). A list with keys reports added, removed and changed items; without keys, added and removed only.\n"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "goal": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "schedule": {
+            "type": "object",
+            "properties": {
+              "preset": {
+                "type": "string",
+                "enum": [
+                  "5m",
+                  "15m",
+                  "1h",
+                  "6h",
+                  "24h",
+                  "7d"
+                ]
+              },
+              "cron": {
+                "type": "string"
+              },
+              "timezone": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "delivery": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "webhook": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "url": {
+                            "type": "string"
+                          },
+                          "secret": {
+                            "type": "string"
+                          }
+                        },
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "email": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "to": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": false
       },
       "execution": {
         "taskSupport": "forbidden"
@@ -6635,9 +7753,382 @@
       }
     },
     {
+      "name": "hasdata_tripadvisor_place_getTripadvisorPlace",
+      "title": "tripadvisor_place: GET /",
+      "description": "Get Tripadvisor Place Details\n\nFetches one Tripadvisor place by its numeric place ID (the `placeId` returned by the Tripadvisor Search API, or the number after `-d` or `-g` in a Tripadvisor URL) and returns `placeResult`, whose fields depend on its `type`. Every place carries name, link, description, rating, review count, ranking, photos, address, phone, website, email and GPS coordinates where Tripadvisor shows them. Hotels add star class, award, styles, subratings, prices by booking provider with the quoted dates, price range, amenities, room features and types, languages spoken, room count, walk score, an AI review summary with highlights, and nearby transit, airports, hotels, restaurants and attractions. Attractions add categories, duration, ticket price, opening hours, neighborhood, how to get there, featured tours, and nearby places; tours (attraction products) add highlights, languages, meeting point, inclusions, exclusions and the operator. Destinations add travel advice (tips and questions), suggested hotels, restaurants and attractions, itineraries, articles, guides, themed collections, related destinations and an FAQ. Use it to enrich search results, build travel and hospitality datasets, or monitor hotel prices and ratings.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "placeId": {
+            "type": "string",
+            "description": "Tripadvisor place ID, as returned by the Tripadvisor Search API. Works for destinations, hotels, attractions, tours and restaurants."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.tripadvisor.com",
+              "ar.tripadvisor.com",
+              "www.tripadvisor.com.ar",
+              "www.tripadvisor.com.au",
+              "www.tripadvisor.at",
+              "www.tripadvisor.be",
+              "fr.tripadvisor.be",
+              "www.tripadvisor.com.br",
+              "www.tripadvisor.ca",
+              "fr.tripadvisor.ca",
+              "www.tripadvisor.cl",
+              "cn.tripadvisor.com",
+              "www.tripadvisor.co",
+              "www.tripadvisor.com.pe",
+              "www.tripadvisor.dk",
+              "www.tripadvisor.com.eg",
+              "www.tripadvisor.fr",
+              "www.tripadvisor.de",
+              "www.tripadvisor.com.gr",
+              "www.tripadvisor.com.hk",
+              "en.tripadvisor.com.hk",
+              "www.tripadvisor.in",
+              "www.tripadvisor.co.id",
+              "www.tripadvisor.ie",
+              "www.tripadvisor.co.il",
+              "www.tripadvisor.it",
+              "www.tripadvisor.jp",
+              "www.tripadvisor.co.kr",
+              "www.tripadvisor.com.my",
+              "www.tripadvisor.com.mx",
+              "www.tripadvisor.nl",
+              "www.tripadvisor.co.nz",
+              "no.tripadvisor.com",
+              "www.tripadvisor.com.ph",
+              "www.tripadvisor.pt",
+              "www.tripadvisor.ru",
+              "www.tripadvisor.com.sg",
+              "www.tripadvisor.co.za",
+              "www.tripadvisor.es",
+              "www.tripadvisor.se",
+              "fr.tripadvisor.ch",
+              "www.tripadvisor.ch",
+              "it.tripadvisor.ch",
+              "www.tripadvisor.com.tw",
+              "th.tripadvisor.com",
+              "www.tripadvisor.com.tr",
+              "www.tripadvisor.co.uk",
+              "www.tripadvisor.com.ve",
+              "www.tripadvisor.com.vn"
+            ],
+            "description": "Tripadvisor domain to use. The domain sets the language of the results. Default is `www.tripadvisor.com`."
+          }
+        },
+        "required": [
+          "placeId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tripadvisor_reviews_getTripadvisorReviews",
+      "title": "tripadvisor_reviews: GET /",
+      "description": "Get Tripadvisor Reviews\n\nFetches reviews of one Tripadvisor place by its numeric place ID (the `placeId` returned by the Tripadvisor Search API, or the number after `-d` in a Tripadvisor URL), up to 20 per request with offset pagination. Filter by star rating (`rating[]`), month of the visit (`month[]`), type of visit (`typeOfVisit[]`: business, couples, family, friends, solo) and review language (`language`); sort by most recent or most detailed. A language filter also returns reviews machine-translated into that language: each review reports its `language` and `originalLanguage`. Returns `searchInformation.totalReviews` for the filters, `pagination` with the next offset and a `hasdataLink` to the next page (absent on the last page), and per review the title, text, rating, sub-ratings, link, date, trip date and type, tips, photos, helpful votes, the author (username, display name, profile link, avatar, contribution count, hometown) and the owner response. Use it for sentiment analysis, competitor and reputation monitoring, or hospitality datasets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "placeId": {
+            "type": "string",
+            "description": "Tripadvisor place ID, as returned by the Tripadvisor Search API."
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "mostRecent",
+              "detailed"
+            ],
+            "description": "Review order."
+          },
+          "rating__": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            "description": "Only reviews with these ratings. Multiple values are combined with OR."
+          },
+          "month__": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            },
+            "description": "Only reviews of visits in these months (1 = January). Multiple values are combined with OR."
+          },
+          "typeOfVisit__": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "business",
+                "couples",
+                "family",
+                "friends",
+                "solo"
+              ]
+            },
+            "description": "Only reviews of these trip types. Multiple values are combined with OR."
+          },
+          "language": {
+            "type": "string",
+            "description": "Review language code, e.g. `en` or `fr`. Includes reviews machine-translated into it; compare `language` and `originalLanguage` on each review. All languages when omitted."
+          },
+          "offset": {
+            "type": "number",
+            "description": "Number of reviews to skip. Use `pagination.nextOffset` from the previous response, or call `pagination.hasdataLink`, which repeats every filter with the next offset."
+          },
+          "limit": {
+            "type": "number",
+            "description": "Number of reviews to return."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.tripadvisor.com",
+              "ar.tripadvisor.com",
+              "www.tripadvisor.com.ar",
+              "www.tripadvisor.com.au",
+              "www.tripadvisor.at",
+              "www.tripadvisor.be",
+              "fr.tripadvisor.be",
+              "www.tripadvisor.com.br",
+              "www.tripadvisor.ca",
+              "fr.tripadvisor.ca",
+              "www.tripadvisor.cl",
+              "cn.tripadvisor.com",
+              "www.tripadvisor.co",
+              "www.tripadvisor.com.pe",
+              "www.tripadvisor.dk",
+              "www.tripadvisor.com.eg",
+              "www.tripadvisor.fr",
+              "www.tripadvisor.de",
+              "www.tripadvisor.com.gr",
+              "www.tripadvisor.com.hk",
+              "en.tripadvisor.com.hk",
+              "www.tripadvisor.in",
+              "www.tripadvisor.co.id",
+              "www.tripadvisor.ie",
+              "www.tripadvisor.co.il",
+              "www.tripadvisor.it",
+              "www.tripadvisor.jp",
+              "www.tripadvisor.co.kr",
+              "www.tripadvisor.com.my",
+              "www.tripadvisor.com.mx",
+              "www.tripadvisor.nl",
+              "www.tripadvisor.co.nz",
+              "no.tripadvisor.com",
+              "www.tripadvisor.com.ph",
+              "www.tripadvisor.pt",
+              "www.tripadvisor.ru",
+              "www.tripadvisor.com.sg",
+              "www.tripadvisor.co.za",
+              "www.tripadvisor.es",
+              "www.tripadvisor.se",
+              "fr.tripadvisor.ch",
+              "www.tripadvisor.ch",
+              "it.tripadvisor.ch",
+              "www.tripadvisor.com.tw",
+              "th.tripadvisor.com",
+              "www.tripadvisor.com.tr",
+              "www.tripadvisor.co.uk",
+              "www.tripadvisor.com.ve",
+              "www.tripadvisor.com.vn"
+            ],
+            "description": "Tripadvisor domain to use. The domain sets the language of the results. Default is `www.tripadvisor.com`."
+          }
+        },
+        "required": [
+          "placeId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tripadvisor_search_getTripadvisorSearchResults",
+      "title": "tripadvisor_search: GET /",
+      "description": "Get Tripadvisor Search Results\n\nRuns a Tripadvisor search for a free-text query (a destination, a property name, or a listing-style phrase like \"luxury hotels in new york city\") with optional search origin coordinates, result type filter, Tripadvisor domain and offset-based pagination. Returns `places` (destinations, hotels, restaurants, attractions and tours with place ID, type, link, description, rating, review count, location, thumbnail and the review snippet that matched the query), `forums` for the forums type, `locations` for Tripadvisor list pages the query resolves to, and `pagination` with the next offset. Each place carries a `hasdataLink` that calls the Tripadvisor Place API for its full details; use it to enrich results, or to build travel and hospitality datasets for a destination.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "The search query, e.g. a destination, a property name or a phrase like `luxury hotels in new york city`."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "all",
+              "hotels",
+              "restaurants",
+              "thingsToDo",
+              "destinations",
+              "forums"
+            ],
+            "description": "Limits results to one type. `all` mixes destinations, hotels, restaurants and things to do; `forums` returns forum topics instead of places."
+          },
+          "lat": {
+            "type": "number",
+            "description": "Latitude of the search origin. Requires `lon`. Results near this point are ranked higher."
+          },
+          "lon": {
+            "type": "number",
+            "description": "Longitude of the search origin. Requires `lat`."
+          },
+          "offset": {
+            "type": "number",
+            "description": "Number of results to skip, e.g. `30` for the second page with the default limit. Use `pagination.nextOffset` from the previous response. Tripadvisor serves results up to offset 1000."
+          },
+          "limit": {
+            "type": "number",
+            "description": "Number of results to return."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.tripadvisor.com",
+              "ar.tripadvisor.com",
+              "www.tripadvisor.com.ar",
+              "www.tripadvisor.com.au",
+              "www.tripadvisor.at",
+              "www.tripadvisor.be",
+              "fr.tripadvisor.be",
+              "www.tripadvisor.com.br",
+              "www.tripadvisor.ca",
+              "fr.tripadvisor.ca",
+              "www.tripadvisor.cl",
+              "cn.tripadvisor.com",
+              "www.tripadvisor.co",
+              "www.tripadvisor.com.pe",
+              "www.tripadvisor.dk",
+              "www.tripadvisor.com.eg",
+              "www.tripadvisor.fr",
+              "www.tripadvisor.de",
+              "www.tripadvisor.com.gr",
+              "www.tripadvisor.com.hk",
+              "en.tripadvisor.com.hk",
+              "www.tripadvisor.in",
+              "www.tripadvisor.co.id",
+              "www.tripadvisor.ie",
+              "www.tripadvisor.co.il",
+              "www.tripadvisor.it",
+              "www.tripadvisor.jp",
+              "www.tripadvisor.co.kr",
+              "www.tripadvisor.com.my",
+              "www.tripadvisor.com.mx",
+              "www.tripadvisor.nl",
+              "www.tripadvisor.co.nz",
+              "no.tripadvisor.com",
+              "www.tripadvisor.com.ph",
+              "www.tripadvisor.pt",
+              "www.tripadvisor.ru",
+              "www.tripadvisor.com.sg",
+              "www.tripadvisor.co.za",
+              "www.tripadvisor.es",
+              "www.tripadvisor.se",
+              "fr.tripadvisor.ch",
+              "www.tripadvisor.ch",
+              "it.tripadvisor.ch",
+              "www.tripadvisor.com.tw",
+              "th.tripadvisor.com",
+              "www.tripadvisor.com.tr",
+              "www.tripadvisor.co.uk",
+              "www.tripadvisor.com.ve",
+              "www.tripadvisor.com.vn"
+            ],
+            "description": "Tripadvisor domain to use. The domain sets the language of the results. Default is `www.tripadvisor.com`."
+          }
+        },
+        "required": [
+          "q"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_walmart_product_getWalmartProduct",
       "title": "walmart_product: GET /",
-      "description": "Get Walmart Product Details\n\nScrapes one Walmart product page on a chosen storefront by item id or URL. Returns title, brand, model, UPC, condition, availability, price with strikethrough before-price and unit price, the seller holding the buy box with its rating and return policy, badges, SNAP EBT eligibility, Walmart+ savings, star rating with the per-star review breakdown and AI review summaries, images, category path, highlights, specifications, AI-generated key item features, variant axes with every option and the itemId each combination resolves to, fulfillment details, and the other-sellers block: how many competitors the page advertises always and, when the page shows it, the cheapest competing price, plus - when otherOffers is enabled - the offer list with each seller name, storefront URL, price, condition, shipping cost, delivery date and return policy. Use for price and buy-box monitoring, seller and marketplace competitor tracking, assortment enrichment of item ids harvested from search, and variant mapping.",
+      "description": "Get Walmart Product Details\n\nScrapes one Walmart product page on a chosen storefront by item id or URL. Returns title, brand, model, UPC, condition, availability, price with strikethrough before-price and unit price, the seller holding the buy box with its rating and return policy, badges, SNAP EBT eligibility, Walmart+ savings, star rating with the per-star review breakdown and AI review summaries, images, category path, highlights, specifications, AI-generated key item features, variant axes with every option and the itemId each combination resolves to, fulfillment details, and the other-sellers block: when otherOffers is enabled, the full offer list with each seller name, storefront URL, price, condition, shipping cost, delivery date and return policy plus its count; when disabled, only the competitor count and cheapest competing price the page itself advertises, which is often absent (notably on walmart.ca). Use for price and buy-box monitoring, seller and marketplace competitor tracking, assortment enrichment of item ids harvested from search, and variant mapping.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -6668,7 +8159,7 @@
           },
           "otherOffers": {
             "type": "boolean",
-            "description": "Also collect the offers of other sellers competing for this item - each seller name, storefront, price, condition, shipping cost, delivery date and return policy. This takes an extra request to Walmart and costs 5 credits on top of the base 10, whether or not the item turns out to have competing sellers. How many competitors the item advertises, and the cheapest competing price, are returned in the `otherOffers` block whether the switch is on or off, so it can be left off until the count shows there is something to collect. Default is `false`."
+            "description": "Also collect the offers of other sellers competing for this item - each seller name, storefront, price, condition, shipping cost, delivery date and return policy. This takes an extra request to Walmart and costs 5 credits on top of the base 10, whether or not the item turns out to have competing sellers. Enable it to get the seller list - it is the only reliable way to know whether other sellers exist, because the product page's own advertised competitor count is often absent (notably on `walmart.ca`) even when sellers are available. With the switch off, the `otherOffers` block is returned only when the page itself advertises a count, and then carries just that count and the cheapest competing price without the seller list. Default is `false`."
           }
         },
         "additionalProperties": false,
@@ -6878,7 +8369,7 @@
     {
       "name": "hasdata_web_scraping_web_scraping_scrapeWebPage",
       "title": "web_scraping_web_scraping: POST /",
-      "description": "Scrape Web Page\n\nUniversal web scraper that fetches any public URL through managed proxies (datacenter or residential, geo-targeted) with optional JS rendering, custom headers, wait conditions, jsScenario actions (click, scroll, fill, waitFor), screenshots, resource/ad/URL blocking (these require JS rendering), and extractRules/aiExtractRules for LLM-driven structured extraction. Returns HTML, text, markdown, and/or JSON along with status code, extracted emails and links, CSS-selector extractions, and AI-structured fields per schema. Use as a fallback/universal fetcher for sites without a dedicated API, for scraping JS-heavy SPAs, bypassing bot protections, capturing screenshots, or producing clean markdown/structured JSON to feed downstream parsers, RAG pipelines, or data warehouses.",
+      "description": "Scrape Web Page\n\nUniversal web scraper that fetches any public URL through managed proxies (datacenter or residential, geo-targeted) with optional JS rendering, custom headers, wait conditions, jsScenario actions (click, scroll, fill, waitFor), screenshots, resource/ad/URL blocking (these require JS rendering), and extractRules/aiExtractRules for LLM-driven structured extraction. Returns HTML, text, markdown, and/or JSON along with status code, extracted emails and links, CSS-selector extractions, and AI-structured fields per schema. Use as a fallback/universal fetcher for sites without a dedicated API, for scraping JS-heavy SPAs, capturing screenshots, or producing clean markdown/structured JSON to feed downstream parsers, RAG pipelines, or data warehouses.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -6914,7 +8405,8 @@
               "JP",
               "SG",
               "IN",
-              "ID"
+              "ID",
+              "IL"
             ],
             "description": "Optional proxy country code."
           },
@@ -6961,6 +8453,10 @@
           "jsRendering": {
             "type": "boolean",
             "description": "Enable JavaScript rendering."
+          },
+          "autoMode": {
+            "type": "boolean",
+            "description": "Use the cheapest proxy type and JS rendering that load the page, overriding `jsRendering` and `proxyType`. The chosen values are returned in `requestMetadata` and billed."
           },
           "extractEmails": {
             "type": "boolean",
@@ -7172,7 +8668,6 @@
               "www.yelp.com.mx",
               "fil.yelp.com.ph",
               "fr.yelp.be",
-              "fr.yelp.ca",
               "www.yelp.fr",
               "fr.yelp.ch",
               "www.yelp.it",
@@ -7256,7 +8751,6 @@
               "www.yelp.com.mx",
               "fil.yelp.com.ph",
               "fr.yelp.be",
-              "fr.yelp.ca",
               "www.yelp.fr",
               "fr.yelp.ch",
               "www.yelp.it",
@@ -7388,7 +8882,6 @@
               "www.yelp.com.mx",
               "fil.yelp.com.ph",
               "fr.yelp.be",
-              "fr.yelp.ca",
               "www.yelp.fr",
               "fr.yelp.ch",
               "www.yelp.it",
@@ -7491,6 +8984,60 @@
         "required": [
           "channelId"
         ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_youtube_comments_getYoutubeComments",
+      "title": "youtube_comments: GET /",
+      "description": "Get YouTube Comments\n\nReturns a page of top-level `comments` for a YouTube video or short identified by its 11-character `videoId` (`v`). Each comment carries its text, author (name, channel id, avatar, verified/creator flags), publish time, and raw + normalized like and reply counts. `pagination` carries the returned comment `count`, the video's total comment count (`totalCount` as shown, `extractedTotalCount` as a number), a `nextPageToken`, and a `hasdataLink` that calls this endpoint for the next page. To page through comments pass the `nextPageToken` from the response back as the `nextPageToken` parameter (the token is self-contained — `v` is not needed on continuation requests). Use to mine video comments for sentiment, feedback or moderation, or to build comment datasets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "v": {
+            "type": "string",
+            "description": "11-character YouTube video ID — the value of the `v=` query parameter in a watch URL (e.g. `dQw4w9WgXcQ` for `https://www.youtube.com/watch?v=dQw4w9WgXcQ`). Required for the first page; omit it on continuation requests that pass `nextPageToken`."
+          },
+          "gl": {
+            "type": "string",
+            "description": "The two-letter country code for the country you want to limit the search to. Provide one exact documented value (245 allowed), e.g. `ac`, `af`."
+          },
+          "hl": {
+            "type": "string",
+            "description": "The two-letter language code for the language you want to use for the search. Provide one exact documented value (159 allowed), e.g. `af`, `ak`."
+          },
+          "deviceType": {
+            "type": "string",
+            "enum": [
+              "desktop",
+              "mobile"
+            ],
+            "description": "Device type for the request."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Token to fetch the next page of comments. Pass the `nextPageToken` from a previous response; omit it for the first page."
+          }
+        },
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
       },
@@ -7687,7 +9234,7 @@
     {
       "name": "hasdata_youtube_video_getYoutubeVideo",
       "title": "youtube_video: GET /",
-      "description": "Get YouTube Video Data\n\nFetches a single YouTube video by its 11-character `videoId`. Returns title, thumbnail, raw + normalized views and likes, `lengthSeconds`, publish date, category, keywords/tags, `isFamilySafe` / `isUnlisted` flags, the uploading channel (id, link, subscribers, avatar), the full description with parsed links and hashtags, available `captions` tracks (with `kind: asr` for auto-generated), Content-ID `music` matches (song/artist/album), creator `socialLinks`, and the `relatedVideos`, `endScreenVideos`, and `relatedShorts` rails. Use to enrich a video URL with metadata, monitor view/like growth, extract music or sponsor/affiliate links, gather features for recommender or RAG pipelines, or detect caption tracks before calling the YouTube Transcript endpoint.",
+      "description": "Get YouTube Video Data\n\nFetches a single YouTube video by its 11-character `videoId`. Returns title, thumbnail, raw + normalized views and likes, `lengthSeconds`, publish date, category, keywords/tags, `isFamilySafe` / `isUnlisted` flags, the uploading channel (id, link, subscribers, avatar), the full description with parsed links and hashtags, available `captions` tracks (with `kind: asr` for auto-generated), Content-ID `music` matches (song/artist/album), creator `socialLinks`, and the `relatedVideos`, `endScreenVideos`, and `relatedShorts` rails, plus a `commentsLink` pointing at the YouTube Comments endpoint for this video. Use to enrich a video URL with metadata, monitor view/like growth, extract music or sponsor/affiliate links, gather features for recommender or RAG pipelines, or detect caption tracks before calling the YouTube Transcript endpoint.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -8049,5 +9596,5 @@
       }
     }
   ],
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
