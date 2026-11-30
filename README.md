@@ -3,7 +3,7 @@
 # HasData MCP Server
 
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1?style=flat-square)](https://modelcontextprotocol.io)
-[![Tools](https://img.shields.io/badge/Tools-74-10b981?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/Tools-88-10b981?style=flat-square)](#tools)
 - [Prompts and resources](#prompts-and-resources)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-0ea5e9?style=flat-square)](https://mcp.hasdata.com/mcp)
 [![hasdata-mcp MCP server](https://glama.ai/mcp/servers/HasData/hasdata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/hasdata-mcp)
@@ -271,10 +271,31 @@ Standalone servers for this group: [airbnb-mcp](https://github.com/HasData/airbn
 | `youtube_video` | YouTube video details |
 | `youtube_channel` | YouTube channel data |
 | `youtube_transcript` | YouTube video transcript |
+| `youtube_comments` | YouTube video comments |
 
 Standalone servers for this group: [facebook-mcp](https://github.com/HasData/facebook-mcp), [instagram-mcp](https://github.com/HasData/instagram-mcp), [tiktok-mcp](https://github.com/HasData/tiktok-mcp), [youtube-mcp](https://github.com/HasData/youtube-mcp).
 
 ---
+
+### Monitoring
+
+A monitor re-runs a scraping request on a schedule and reports what changed, with a diff per tracked field. Setup and delivery options are in the [Monitoring API docs](https://docs.hasdata.com/apis/monitoring/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=mcp&utm_content=hasdata-mcp-readme).
+
+| Tool | Description |
+|---|---|
+| `monitoring_monitors_listEndpoints` | APIs a monitor can watch, with their params and credit cost |
+| `monitoring_monitors_createMonitor` | Create a monitor: endpoint, resources, tracked fields, schedule, delivery |
+| `monitoring_monitors_listMonitors` | List the workspace's monitors |
+| `monitoring_monitors_getMonitor` | One monitor with its schedule, status and activity |
+| `monitoring_monitors_updateMonitor` | Change a monitor's resources, fields, schedule or delivery |
+| `monitoring_monitors_deleteMonitor` | Delete a monitor |
+| `monitoring_monitors_pauseMonitor` | Pause scheduled checks |
+| `monitoring_monitors_resumeMonitor` | Resume a paused monitor |
+| `monitoring_monitors_runCheck` | Run a check now |
+| `monitoring_monitors_getCheck` | A check's status and per-resource results |
+| `monitoring_monitors_getSnapshot` | Latest snapshot of one resource |
+| `monitoring_monitors_listChanges` | Changes feed across all monitors |
+| `monitoring_monitors_listMonitorChanges` | Changes of one monitor |
 
 ## Prompts and resources
 
@@ -303,7 +324,7 @@ The server ships 20 prompts, ready-made workflows a client can offer instead of 
 | `yelp_reputation` | Pull a business's rating and recent review themes. |
 | `google_flights` | Compare flight options between two airports. |
 
-Alongside them the server exposes 159 resources, one per parameter whose accepted values are a fixed list, across 30 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
+Alongside them the server exposes 162 resources, one per parameter whose accepted values are a fixed list, across 31 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
 
 | Service | Parameters with a fixed list |
 | --- | ---: |
@@ -324,6 +345,7 @@ Alongside them the server exposes 159 resources, one per parameter whose accepte
 | `google_travel_flights` | 4 |
 | `indeed` | 4 |
 | `google_travel_flights_deals` | 3 |
+| `monitoring` | 3 |
 | `walmart` | 3 |
 | `web_scraping` | 2 |
 | `yellowpages` | 2 |

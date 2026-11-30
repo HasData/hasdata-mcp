@@ -51,7 +51,12 @@ async function rpc(method) {
 
 // The README writes tools in short form: hasdata_google_serp_serp_getSearchResults is listed
 // as google_serp_serp. Strip the prefix and the verb suffix to compare like with like.
-const shortName = (n) => n.replace(/^hasdata_/, '').replace(/_(get|perform|scrape)[A-Z].*$/, '');
+// Monitoring tools are verbs on one resource (monitoring_monitors_getMonitor, _getCheck,
+// _getSnapshot), so stripping the verb would fold three tools into one name. They keep it.
+const shortName = (n) => {
+    const s = n.replace(/^hasdata_/, '');
+    return s.startsWith('monitoring_') ? s : s.replace(/_(get|perform|scrape)[A-Z].*$/, '');
+};
 
 // Only the Tools section. The prompts table and the resources summary further down use the
 // same row shape, and counting those as tools is how a first attempt at this test went wrong.
@@ -61,7 +66,7 @@ const toolsSection = () => {
     const after = README.indexOf('\n## ', start + 1);
     return README.slice(start, after < 0 ? README.length : after);
 };
-const readmeTools = () => [...toolsSection().matchAll(/^\| `([a-z0-9_]+)`/gm)].map((m) => m[1]);
+const readmeTools = () => [...toolsSection().matchAll(/^\| `([A-Za-z0-9_]+)`/gm)].map((m) => m[1]);
 
 let cached;
 const live = () => (cached ??= Promise.all([rpc('tools/list'), rpc('prompts/list'), rpc('resources/list')]));
