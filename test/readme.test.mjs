@@ -55,7 +55,7 @@ async function rpc(method) {
 // _getSnapshot), so stripping the verb would fold three tools into one name. They keep it.
 const shortName = (n) => {
     const s = n.replace(/^hasdata_/, '');
-    return s.startsWith('monitoring_') ? s : s.replace(/_(get|perform|scrape)[A-Z].*$/, '');
+    return s.startsWith('monitoring_') ? s : s.replace(/_(get|perform|scrape|search)[A-Z].*$/, '');
 };
 
 // Only the Tools section. The prompts table and the resources summary further down use the

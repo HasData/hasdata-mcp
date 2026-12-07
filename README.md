@@ -3,7 +3,7 @@
 # HasData MCP Server
 
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1?style=flat-square)](https://modelcontextprotocol.io)
-[![Tools](https://img.shields.io/badge/Tools-88-10b981?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/Tools-105-10b981?style=flat-square)](#tools)
 - [Prompts and resources](#prompts-and-resources)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-0ea5e9?style=flat-square)](https://mcp.hasdata.com/mcp)
 [![hasdata-mcp MCP server](https://glama.ai/mcp/servers/HasData/hasdata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/hasdata-mcp)
@@ -154,7 +154,6 @@ Standalone server for this group: [web-scraping-mcp](https://github.com/HasData/
 | `google_serp_news` | Google News results |
 | `google_serp_shopping` | Google Shopping results |
 | `google_serp_events` | Google Events results |
-| `google_serp_product` | Google product details |
 | `google_serp_immersive_product` | Google immersive product details |
 | `google_serp_ai_overview` | Google AI Overview results |
 | `google_serp_ai_mode` | Google AI Mode results |
@@ -183,6 +182,7 @@ Standalone servers for this group: [google-search-mcp](https://github.com/HasDat
 |---|---|
 | `bing_serp` | Bing Search results |
 | `duckduckgo_serp` | DuckDuckGo Search results |
+| `baidu_serp` | Baidu Search results |
 
 Standalone servers for this group: [bing-mcp](https://github.com/HasData/bing-mcp), [duckduckgo-mcp](https://github.com/HasData/duckduckgo-mcp).
 
@@ -202,7 +202,6 @@ Standalone server for this group: [chatgpt-mcp](https://github.com/HasData/chatg
 |---|---|
 | `amazon_search` | Amazon search results |
 | `amazon_product` | Amazon product details by ASIN |
-| `amazon_reviews` | Amazon product reviews |
 | `amazon_seller` | Amazon seller storefront profile |
 | `amazon_seller_products` | Amazon seller catalog products |
 | `walmart_search` | Walmart search results |
@@ -210,6 +209,10 @@ Standalone server for this group: [chatgpt-mcp](https://github.com/HasData/chatg
 | `walmart_reviews` | Walmart product reviews |
 | `shopify_products` | Shopify store products |
 | `shopify_collections` | Shopify store collections |
+| `tiktok_shop_search` | TikTok Shop search results |
+| `tiktok_shop_product` | TikTok Shop product details |
+| `tiktok_shop_category` | TikTok Shop category with its products |
+| `tiktok_shop_store` | TikTok Shop store with its products |
 
 Standalone servers for this group: [amazon-mcp](https://github.com/HasData/amazon-mcp), [walmart-mcp](https://github.com/HasData/walmart-mcp), [shopify-mcp](https://github.com/HasData/shopify-mcp).
 
@@ -232,6 +235,7 @@ Standalone servers for this group: [zillow-mcp](https://github.com/HasData/zillo
 | `indeed_job` | Indeed job details |
 | `glassdoor_listing` | Glassdoor job listings |
 | `glassdoor_job` | Glassdoor job details |
+| `glassdoor_reviews` | Glassdoor employee reviews of a company |
 
 Standalone servers for this group: [indeed-mcp](https://github.com/HasData/indeed-mcp), [glassdoor-mcp](https://github.com/HasData/glassdoor-mcp).
 
@@ -251,22 +255,40 @@ Standalone servers for this group: [indeed-mcp](https://github.com/HasData/indee
 | `tripadvisor_search` | Tripadvisor search for places |
 | `tripadvisor_place` | Tripadvisor place details |
 | `tripadvisor_reviews` | Tripadvisor place reviews |
+| `skyscanner_flights` | Skyscanner flight search, one-way, round-trip or multi-city |
+| `skyscanner_hotels` | Skyscanner hotel search |
+| `skyscanner_hotels_place` | Skyscanner hotel details |
 
 Standalone servers for this group: [airbnb-mcp](https://github.com/HasData/airbnb-mcp), [booking-mcp](https://github.com/HasData/booking-mcp), [yelp-mcp](https://github.com/HasData/yelp-mcp), [yellowpages-mcp](https://github.com/HasData/yellowpages-mcp).
+
+### Company reviews
+
+| Tool | Description |
+|---|---|
+| `trustpilot_search` | Trustpilot company search |
+| `trustpilot_company` | Trustpilot company profile |
+| `trustpilot_reviews` | Trustpilot company reviews |
 
 ### Social & Video
 
 | Tool | Description |
 |---|---|
 | `facebook_profile` | Facebook public page or profile details |
+| `facebook_reels` | Reels of a Facebook page or profile |
+| `facebook_reel` | One Facebook Reel with its exact view count |
 | `instagram_profile` | Instagram public profile details |
 | `instagram_posts` | Instagram public account posts |
 | `instagram_reels` | Instagram public account reels |
 | `instagram_comments` | Comments on an Instagram post |
+| `instagram_popular` | Popular Instagram Reels for a keyword or hashtag |
+| `instagram_trending` | Sections of Instagram's popular page |
+| `instagram_location` | Instagram location page with its top posts |
 | `tiktok_profile` | TikTok public profile details |
 | `tiktok_posts` | TikTok account videos |
 | `tiktok_search` | TikTok search for videos or users |
 | `tiktok_comments` | TikTok video comments |
+| `tiktok_discover` | Videos on a TikTok discover page for a keyword |
+| `tiktok_transcript` | TikTok video transcript |
 | `youtube_search` | YouTube search results |
 | `youtube_video` | YouTube video details |
 | `youtube_channel` | YouTube channel data |
@@ -324,22 +346,26 @@ The server ships 20 prompts, ready-made workflows a client can offer instead of 
 | `yelp_reputation` | Pull a business's rating and recent review themes. |
 | `google_flights` | Compare flight options between two airports. |
 
-Alongside them the server exposes 162 resources, one per parameter whose accepted values are a fixed list, across 31 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
+Alongside them the server exposes 183 resources, one per parameter whose accepted values are a fixed list, across 39 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
 
 | Service | Parameters with a fixed list |
 | --- | ---: |
 | `redfin` | 30 |
 | `booking` | 16 |
 | `zillow` | 11 |
-| `google_serp` | 10 |
-| `youtube` | 10 |
-| `amazon` | 7 |
+| `google_serp` | 9 |
+| `youtube` | 9 |
+| `glassdoor` | 8 |
 | `google_travel` | 7 |
+| `skyscanner` | 7 |
+| `tripadvisor` | 6 |
+| `trustpilot` | 6 |
 | `bing` | 5 |
 | `duckduckgo` | 5 |
-| `glassdoor` | 5 |
 | `google_images` | 5 |
 | `google_trends` | 5 |
+| `amazon` | 4 |
+| `baidu` | 4 |
 | `google_maps` | 4 |
 | `google_scholar` | 4 |
 | `google_travel_flights` | 4 |
@@ -347,16 +373,22 @@ Alongside them the server exposes 162 resources, one per parameter whose accepte
 | `google_travel_flights_deals` | 3 |
 | `monitoring` | 3 |
 | `walmart` | 3 |
+| `google_finance` | 2 |
+| `tiktok` | 2 |
 | `web_scraping` | 2 |
 | `yellowpages` | 2 |
 | `yelp` | 2 |
-| `amazon_reviews` | 1 |
-| `amazon_search` | 1 |
 | `facebook` | 1 |
 | `google_travel_hotels` | 1 |
-| `tiktok` | 1 |
+| `skyscanner_flights` | 1 |
+| `skyscanner_hotels` | 1 |
+| `tiktok_shop` | 1 |
+| `tiktok_shop_search` | 1 |
+| `tiktok_shop_store` | 1 |
 | `walmart_reviews` | 1 |
 | `walmart_search` | 1 |
+| `youtube_comments` | 1 |
+| `youtube_search` | 1 |
 
 Both lists are served without an API key, so a client can read them before a user has signed up.
 
@@ -370,10 +402,12 @@ If your agent only needs one site, use its standalone server instead of the full
 | Amazon | [amazon-mcp](https://github.com/HasData/amazon-mcp) | `@hasdata/amazon-mcp` | `hasdata-amazon-mcp` | `amazon` |
 | Bing | [bing-mcp](https://github.com/HasData/bing-mcp) | `@hasdata/bing-mcp` | `hasdata-bing-mcp` | `bing` |
 | Booking.com | [booking-mcp](https://github.com/HasData/booking-mcp) | `@hasdata/booking-mcp` | `hasdata-booking-mcp` | `booking` |
+| ChatGPT | [chatgpt-mcp](https://github.com/HasData/chatgpt-mcp) | `@hasdata/chatgpt-mcp` | `hasdata-chatgpt-mcp` | `chatgpt` |
 | DuckDuckGo | [duckduckgo-mcp](https://github.com/HasData/duckduckgo-mcp) | `@hasdata/duckduckgo-mcp` | `hasdata-duckduckgo-mcp` | `duckduckgo` |
 | Facebook | [facebook-mcp](https://github.com/HasData/facebook-mcp) | `@hasdata/facebook-mcp` | `hasdata-facebook-mcp` | `facebook` |
 | Glassdoor | [glassdoor-mcp](https://github.com/HasData/glassdoor-mcp) | `@hasdata/glassdoor-mcp` | `hasdata-glassdoor-mcp` | `glassdoor` |
 | Google Flights | [google-flights-mcp](https://github.com/HasData/google-flights-mcp) | `@hasdata/google-flights-mcp` | `hasdata-google-flights-mcp` | `google_travel_flights` |
+| Google Flights Deals | [google-flights-deals-mcp](https://github.com/HasData/google-flights-deals-mcp) | `@hasdata/google-flights-deals-mcp` | `hasdata-google-flights-deals-mcp` | `google_travel_flights_deals` |
 | Google Hotels | [google-hotels-mcp](https://github.com/HasData/google-hotels-mcp) | `@hasdata/google-hotels-mcp` | `hasdata-google-hotels-mcp` | `google_travel_hotels` |
 | Google Images | [google-images-mcp](https://github.com/HasData/google-images-mcp) | `@hasdata/google-images-mcp` | `hasdata-google-images-mcp` | `google_images` |
 | Google Maps | [google-maps-mcp](https://github.com/HasData/google-maps-mcp) | `@hasdata/google-maps-mcp` | `hasdata-google-maps-mcp` | `google_maps` |
