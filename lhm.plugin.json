@@ -456,45 +456,38 @@
       "mimeType": "application/json"
     },
     {
-      "name": "amazon_reviewerType",
-      "title": "amazon: allowed reviewerType values",
-      "uri": "hasdata://amazon/reviewerType",
-      "description": "All 2 accepted values of `reviewerType` (The type of reviewers to filter.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "amazon_stars",
-      "title": "amazon: allowed stars values",
-      "uri": "hasdata://amazon/stars",
-      "description": "All 8 accepted values of `stars` (The star ratings to filter reviews.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "amazon_format",
-      "title": "amazon: allowed format values",
-      "uri": "hasdata://amazon/format",
-      "description": "All 2 accepted values of `format` (The format type to filter reviews. Include reviews of any product format/variant or specifically to the current format/variant.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "amazon_mediaType",
-      "title": "amazon: allowed mediaType values",
-      "uri": "hasdata://amazon/mediaType",
-      "description": "All 2 accepted values of `mediaType` (The media type to filter reviews.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "amazon_reviews_sortBy",
-      "title": "amazon_reviews: allowed sortBy values",
-      "uri": "hasdata://amazon_reviews/sortBy",
-      "description": "All 2 accepted values of `sortBy` (The criterion to sort reviews.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "amazon_search_sortBy",
-      "title": "amazon_search: allowed sortBy values",
-      "uri": "hasdata://amazon_search/sortBy",
+      "name": "amazon_sortBy",
+      "title": "amazon: allowed sortBy values",
+      "uri": "hasdata://amazon/sortBy",
       "description": "All 6 accepted values of `sortBy` (Parameter used for sorting results)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "baidu_language",
+      "title": "baidu: allowed language values",
+      "uri": "hasdata://baidu/language",
+      "description": "All 3 accepted values of `language` (Limits results to pages in simplified or traditional Chinese.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "baidu_timePeriod",
+      "title": "baidu: allowed timePeriod values",
+      "uri": "hasdata://baidu/timePeriod",
+      "description": "All 4 accepted values of `timePeriod` (Limits results to pages published within the last day, week, month or year.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "baidu_fileType",
+      "title": "baidu: allowed fileType values",
+      "uri": "hasdata://baidu/fileType",
+      "description": "All 5 accepted values of `fileType` (Limits results to documents of the given file type.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "baidu_searchIn",
+      "title": "baidu: allowed searchIn values",
+      "uri": "hasdata://baidu/searchIn",
+      "description": "All 2 accepted values of `searchIn` (Matches the query only in page titles or only in URLs.)",
       "mimeType": "application/json"
     },
     {
@@ -722,6 +715,27 @@
       "mimeType": "application/json"
     },
     {
+      "name": "glassdoor_sortBy",
+      "title": "glassdoor: allowed sortBy values",
+      "uri": "hasdata://glassdoor/sortBy",
+      "description": "All 5 accepted values of `sortBy` (Review order.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "glassdoor_employmentStatus__",
+      "title": "glassdoor: allowed employmentStatus__ values",
+      "uri": "hasdata://glassdoor/employmentStatus__",
+      "description": "All 5 accepted values of `employmentStatus__` (Only reviews by people with these employment types. Multiple values are combined with OR. Defaults to `fullTime` and `partTime`.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "glassdoor_language",
+      "title": "glassdoor: allowed language values",
+      "uri": "hasdata://glassdoor/language",
+      "description": "All 7 accepted values of `language` (Review language.)",
+      "mimeType": "application/json"
+    },
+    {
       "name": "google_finance_window",
       "title": "google_finance: allowed window values",
       "uri": "hasdata://google_finance/window",
@@ -852,13 +866,6 @@
       "title": "google_serp: allowed domain values",
       "uri": "hasdata://google_serp/domain",
       "description": "All 195 accepted values of `domain` (Google domain to use. Default is google.com.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "google_serp_searchType",
-      "title": "google_serp: allowed searchType values",
-      "uri": "hasdata://google_serp/searchType",
-      "description": "All 3 accepted values of `searchType` (Parameter for fetching specific product information, such as 'offers', 'specs', or 'reviews'.)",
       "mimeType": "application/json"
     },
     {
@@ -1296,10 +1303,101 @@
       "mimeType": "application/json"
     },
     {
+      "name": "skyscanner_flightType",
+      "title": "skyscanner: allowed flightType values",
+      "uri": "hasdata://skyscanner/flightType",
+      "description": "All 3 accepted values of `flightType` (Whether the trip is one-way, round-trip or multi-city.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_travelClass",
+      "title": "skyscanner: allowed travelClass values",
+      "uri": "hasdata://skyscanner/travelClass",
+      "description": "All 4 accepted values of `travelClass` (The cabin class for the flight.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_flights_sortBy",
+      "title": "skyscanner_flights: allowed sortBy values",
+      "uri": "hasdata://skyscanner_flights/sortBy",
+      "description": "All 5 accepted values of `sortBy` (The order the itineraries are returned in.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_stops",
+      "title": "skyscanner: allowed stops values",
+      "uri": "hasdata://skyscanner/stops",
+      "description": "All 3 accepted values of `stops` (The maximum number of stops allowed per leg.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_gl",
+      "title": "skyscanner: allowed gl values",
+      "uri": "hasdata://skyscanner/gl",
+      "description": "All 15 accepted values of `gl` (The country of the search, as a lowercase country code, which sets the sellers and prices.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_market",
+      "title": "skyscanner: allowed market values",
+      "uri": "hasdata://skyscanner/market",
+      "description": "All 15 accepted values of `market` (The market (point of sale) the search runs in, which sets the sellers and prices.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_locale",
+      "title": "skyscanner: allowed locale values",
+      "uri": "hasdata://skyscanner/locale",
+      "description": "All 9 accepted values of `locale` (The language and region the results are localized to.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_currency",
+      "title": "skyscanner: allowed currency values",
+      "uri": "hasdata://skyscanner/currency",
+      "description": "All 11 accepted values of `currency` (The currency of returned prices.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "skyscanner_hotels_sortBy",
+      "title": "skyscanner_hotels: allowed sortBy values",
+      "uri": "hasdata://skyscanner_hotels/sortBy",
+      "description": "All 6 accepted values of `sortBy` (The order the hotels are returned in.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tiktok_country",
+      "title": "tiktok: allowed country values",
+      "uri": "hasdata://tiktok/country",
+      "description": "All 26 accepted values of `country` (Country whose TikTok users see the videos.)",
+      "mimeType": "application/json"
+    },
+    {
       "name": "tiktok_type",
       "title": "tiktok: allowed type values",
       "uri": "hasdata://tiktok/type",
       "description": "All 2 accepted values of `type` (What to search for — videos or users. Defaults to video.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tiktok_shop_search_sort",
+      "title": "tiktok_shop_search: allowed sort values",
+      "uri": "hasdata://tiktok_shop_search/sort",
+      "description": "All 3 accepted values of `sort` (Result order.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tiktok_shop_rating",
+      "title": "tiktok_shop: allowed rating values",
+      "uri": "hasdata://tiktok_shop/rating",
+      "description": "All 1 accepted values of `rating` (Only products rated 4 stars and up.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "tiktok_shop_store_sort",
+      "title": "tiktok_shop_store: allowed sort values",
+      "uri": "hasdata://tiktok_shop_store/sort",
+      "description": "All 4 accepted values of `sort` (Product order in the store.)",
       "mimeType": "application/json"
     },
     {
@@ -1342,6 +1440,48 @@
       "title": "tripadvisor: allowed type values",
       "uri": "hasdata://tripadvisor/type",
       "description": "All 6 accepted values of `type` (Limits results to one type. `all` mixes destinations, hotels, restaurants and things to do; `forums` returns forum topics instead of places.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "trustpilot_country",
+      "title": "trustpilot: allowed country values",
+      "uri": "hasdata://trustpilot/country",
+      "description": "All 22 accepted values of `country` (Trustpilot country site to read the company from. Reviews are shared across sites; the country sets the default review language (e.g. `de` German, `br` Portuguese), which the `language` parameter can override. Default is `www` (English).)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "trustpilot_sortBy",
+      "title": "trustpilot: allowed sortBy values",
+      "uri": "hasdata://trustpilot/sortBy",
+      "description": "All 2 accepted values of `sortBy` (Review order.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "trustpilot_stars__",
+      "title": "trustpilot: allowed stars__ values",
+      "uri": "hasdata://trustpilot/stars__",
+      "description": "All 5 accepted values of `stars__` (Only reviews with these star ratings. Multiple values are combined with OR.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "trustpilot_date",
+      "title": "trustpilot: allowed date values",
+      "uri": "hasdata://trustpilot/date",
+      "description": "All 4 accepted values of `date` (Only reviews within this period.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "trustpilot_trustscore",
+      "title": "trustpilot: allowed trustscore values",
+      "uri": "hasdata://trustpilot/trustscore",
+      "description": "All 3 accepted values of `trustscore` (Only companies with at least this TrustScore.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "trustpilot_numberOfReviews",
+      "title": "trustpilot: allowed numberOfReviews values",
+      "uri": "hasdata://trustpilot/numberOfReviews",
+      "description": "All 5 accepted values of `numberOfReviews` (Only companies with at least this many reviews.)",
       "mimeType": "application/json"
     },
     {
@@ -1450,9 +1590,16 @@
       "mimeType": "application/json"
     },
     {
-      "name": "youtube_sortBy",
-      "title": "youtube: allowed sortBy values",
-      "uri": "hasdata://youtube/sortBy",
+      "name": "youtube_comments_sortBy",
+      "title": "youtube_comments: allowed sortBy values",
+      "uri": "hasdata://youtube_comments/sortBy",
+      "description": "All 2 accepted values of `sortBy` (Comment order, `top` (YouTube's Top comments) or `newest`.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "youtube_search_sortBy",
+      "title": "youtube_search: allowed sortBy values",
+      "uri": "hasdata://youtube_search/sortBy",
       "description": "All 5 accepted values of `sortBy` (Sort order applied to the results page. `relevance` (default) — best match for the query; `date` — newest first; `views` — most viewed first; `rating` — highest rated first; `popularity` — trending/most popular.)",
       "mimeType": "application/json"
     },
@@ -1824,154 +1971,6 @@
       }
     },
     {
-      "name": "hasdata_amazon_reviews_getProductReviews",
-      "title": "amazon_reviews: GET /",
-      "description": "Get Amazon Product Reviews\n\nPaginated fetch of customer reviews for an Amazon ASIN with filters for star rating (1-5, positive, critical), reviewer type (all vs verified purchase), media-only reviews, current-variant vs all-formats, keyword search, and sort (helpful/recent). Returns per-review title, body, star rating, author name and profile, review date, helpful-vote count, variant/format attributes, and attached media URLs, plus aggregate rating histogram. Use for voice-of-customer analysis, sentiment and theme extraction, feature-request mining, competitor review benchmarking, and feeding review-summarization or Q&A agents.",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "asin": {
-            "type": "string",
-            "description": "The Amazon Standard Identification Number (ASIN) of the product."
-          },
-          "domain": {
-            "type": "string",
-            "enum": [
-              "www.amazon.com",
-              "www.amazon.de",
-              "www.amazon.co.uk",
-              "www.amazon.ae",
-              "www.amazon.com.au",
-              "www.amazon.com.be",
-              "www.amazon.com.br",
-              "www.amazon.ca",
-              "www.amazon.eg",
-              "www.amazon.es",
-              "www.amazon.fr",
-              "www.amazon.ie",
-              "www.amazon.in",
-              "www.amazon.it",
-              "www.amazon.co.jp",
-              "www.amazon.com.mx",
-              "www.amazon.nl",
-              "www.amazon.pl",
-              "www.amazon.sa",
-              "www.amazon.se",
-              "www.amazon.sg",
-              "www.amazon.com.tr",
-              "www.amazon.co.za"
-            ],
-            "description": "Amazon domain to use. Default is www.amazon.com."
-          },
-          "language": {
-            "type": "string",
-            "enum": [
-              "AR",
-              "BN",
-              "CS",
-              "DA",
-              "DE",
-              "EN",
-              "ES",
-              "FR",
-              "HI",
-              "IT",
-              "JP",
-              "KN",
-              "ML",
-              "MR",
-              "NL",
-              "PL",
-              "PT",
-              "SV",
-              "TA",
-              "TE",
-              "TR",
-              "ZH"
-            ],
-            "description": "Optional Amazon language code. Supported values depend on the selected domain."
-          },
-          "page": {
-            "type": "number",
-            "description": "The page number to retrieve."
-          },
-          "searchTerm": {
-            "type": "string",
-            "description": "A term to search within the reviews."
-          },
-          "reviewerType": {
-            "type": "string",
-            "enum": [
-              "allReviews",
-              "verifiedPurchaseReviews"
-            ],
-            "description": "The type of reviewers to filter."
-          },
-          "stars": {
-            "type": "string",
-            "enum": [
-              "allStars",
-              "fiveStar",
-              "fourStar",
-              "threeStar",
-              "twoStar",
-              "oneStar",
-              "positive",
-              "critical"
-            ],
-            "description": "The star ratings to filter reviews."
-          },
-          "format": {
-            "type": "string",
-            "enum": [
-              "allFormats",
-              "currentFormat"
-            ],
-            "description": "The format type to filter reviews. Include reviews of any product format/variant or specifically to the current format/variant."
-          },
-          "mediaType": {
-            "type": "string",
-            "enum": [
-              "allReviews",
-              "mediaReviews"
-            ],
-            "description": "The media type to filter reviews."
-          },
-          "sortBy": {
-            "type": "string",
-            "enum": [
-              "helpful",
-              "recent"
-            ],
-            "description": "The criterion to sort reviews."
-          }
-        },
-        "required": [
-          "asin"
-        ],
-        "additionalProperties": false,
-        "$schema": "http://json-schema.org/draft-07/schema#"
-      },
-      "annotations": {
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "openWorldHint": true
-      },
-      "execution": {
-        "taskSupport": "forbidden"
-      },
-      "_meta": {
-        "securitySchemes": [
-          {
-            "type": "oauth2",
-            "scopes": [
-              "mcp:tools"
-            ]
-          }
-        ]
-      }
-    },
-    {
       "name": "hasdata_amazon_search_getSearchResults",
       "title": "amazon_search: GET /",
       "description": "Get Amazon Search Results\n\nRuns a keyword search on a chosen Amazon domain with pagination, delivery zip/location scoping, and sort order (featured, price low-to-high, price high-to-low, avg-customer-review, newest). Returns the organic results list with ASIN, title, thumbnail, product URL, price and list price, currency, star rating, review count, Prime/sponsored flags, and position, plus a `searchInformation` block with the echoed `query`, a `noResults` flag that is true when Amazon matched nothing, and the displayed total count. Use for SERP monitoring, keyword/share-of-shelf tracking, competitor discovery, ASIN harvesting to feed downstream product/reviews endpoints, and building product-research or price-comparison agents.",
@@ -2258,6 +2257,101 @@
         },
         "required": [
           "sellerId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_baidu_serp_getBaiduSearchResults",
+      "title": "baidu_serp: GET /",
+      "description": "Get Baidu Search Results\n\nSearches Baidu, the main search engine in mainland China, so Chinese-language queries return the fullest results and answer boxes. The `site:`, `filetype:`, `intitle:` and `inurl:` operators work inside `q`, while Baidu treats quoted phrases loosely and ignores word exclusion with `-`. `dateFrom` and `dateTo` override `timePeriod` and are read in Beijing time. Organic links are the real destination URLs, not Baidu redirects.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "The search term, which may include Baidu search operators."
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "all",
+              "simplified",
+              "traditional"
+            ],
+            "description": "Limits results to pages in simplified or traditional Chinese."
+          },
+          "timePeriod": {
+            "type": "string",
+            "enum": [
+              "day",
+              "week",
+              "month",
+              "year"
+            ],
+            "description": "Limits results to pages published within the last day, week, month or year."
+          },
+          "dateFrom": {
+            "type": "string",
+            "description": "The earliest publication date of the results."
+          },
+          "dateTo": {
+            "type": "string",
+            "description": "The latest publication date of the results."
+          },
+          "site": {
+            "type": "string",
+            "description": "Limits results to a single website."
+          },
+          "fileType": {
+            "type": "string",
+            "enum": [
+              "pdf",
+              "doc",
+              "xls",
+              "ppt",
+              "rtf"
+            ],
+            "description": "Limits results to documents of the given file type."
+          },
+          "searchIn": {
+            "type": "string",
+            "enum": [
+              "title",
+              "url"
+            ],
+            "description": "Matches the query only in page titles or only in URLs."
+          },
+          "page": {
+            "type": "number",
+            "description": "The page number of the results."
+          },
+          "num": {
+            "type": "number",
+            "description": "The number of results per page."
+          }
+        },
+        "required": [
+          "q"
         ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
@@ -3276,6 +3370,84 @@
       }
     },
     {
+      "name": "hasdata_facebook_reel_getFacebookReel",
+      "title": "facebook_reel: GET /",
+      "description": "Get Facebook Reel\n\nReturns one public Facebook Reel by URL, to measure a Reel's reach or refresh the stats of Reels listed by the Facebook Reels API. Its view count is exact, unlike the rounded views the list endpoint returns. A Reel's `/reel/<id>`, `/videos/` or `watch/?v=` URL all work.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL of the Facebook Reel to scrape."
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_facebook_reels_getFacebookReels",
+      "title": "facebook_reels: GET /",
+      "description": "Get Facebook Reels\n\nLists the Reels of a public Facebook page or profile, newest first, to rank them by views or track a creator's reach. extractedViews is parsed from the rounded figure Facebook shows logged out (views \"1.3M\" becomes 1300000); for the exact count, reactions and comments, call the Reel API through each Reel's hasdataLink. Walk older Reels by passing pagination.nextPageToken back with the same handle.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "handle": {
+            "type": "string",
+            "description": "Username (with or without `@`) or numeric profile id of a public page or profile."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "The `pagination.nextPageToken` of the previous response for the same handle."
+          }
+        },
+        "required": [
+          "handle"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_gemini_chat_getGeminiAnswer",
       "title": "gemini_chat: GET /",
       "description": "Get Google Gemini Answer\n\nSends a prompt to Google Gemini anonymously and returns the markdown answer plus cited web sources (domain, title, snippet, cited text, favicon), inline images (source page, thumbnail, alt), the detected model, answer language, whether a web search ran, and a subsequentRequestToken. The answer language follows the prompt and hl. Pass the subsequentRequestToken from a previous answer to continue that conversation; omit it to start fresh. Use for cited answers, RAG grounding, AI-visibility monitoring or model-answer datasets.",
@@ -3466,6 +3638,105 @@
         "required": [
           "keyword",
           "location"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_glassdoor_reviews_getGlassdoorReviews",
+      "title": "glassdoor_reviews: GET /",
+      "description": "Get Glassdoor Reviews\n\nFetches a company's Glassdoor employee reviews. `employerId` is the number after `E` in a Glassdoor company URL (`E9079` in `glassdoor.com/Reviews/Google-Reviews-E9079.htm`) or `jobs[].employerInfo.id` from the Glassdoor Listing API. `searchInformation.totalResults` counts only reviews matching the filters, and contract, intern and freelance reviews are excluded unless requested, so it is usually below `employer.reviewsCount` even with no filters set. `employer.name` and `logoUrl` are read from the returned reviews, so a page with no matching reviews omits them. Use it for employer-brand monitoring and sentiment analysis of employee feedback.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "employerId": {
+            "type": "number",
+            "description": "Glassdoor employer ID - the number after `E` in a company URL, e.g. `9079` for `glassdoor.com/Reviews/Google-Reviews-E9079.htm`. The Glassdoor Listing API returns it as `jobs[].employerInfo.id`."
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "mostRelevant",
+              "newest",
+              "oldest",
+              "highestRating",
+              "lowestRating"
+            ],
+            "description": "Review order."
+          },
+          "q": {
+            "type": "string",
+            "description": "Only reviews that mention this keyword, e.g. `remote`."
+          },
+          "rating": {
+            "type": "number",
+            "description": "Only reviews rated at least this many stars overall, e.g. `4` returns 4- and 5-star reviews."
+          },
+          "employmentStatus__": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "fullTime",
+                "partTime",
+                "contract",
+                "intern",
+                "freelance"
+              ]
+            },
+            "description": "Only reviews by people with these employment types. Multiple values are combined with OR. Defaults to `fullTime` and `partTime`."
+          },
+          "currentEmployees": {
+            "type": "boolean",
+            "description": "Only reviews by people who still work at the company."
+          },
+          "jobTitle": {
+            "type": "string",
+            "description": "Only reviews by people with this job title, e.g. `Software Engineer`."
+          },
+          "page": {
+            "type": "number",
+            "description": "Page number."
+          },
+          "num": {
+            "type": "number",
+            "description": "Number of reviews per page."
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "fr",
+              "de",
+              "es",
+              "pt",
+              "it",
+              "nl"
+            ],
+            "description": "Review language."
+          }
+        },
+        "required": [
+          "employerId"
         ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
@@ -4392,80 +4663,6 @@
             "description": "Sort order for articles in a story. Use only with storyToken."
           }
         },
-        "additionalProperties": false,
-        "$schema": "http://json-schema.org/draft-07/schema#"
-      },
-      "annotations": {
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "openWorldHint": true
-      },
-      "execution": {
-        "taskSupport": "forbidden"
-      },
-      "_meta": {
-        "securitySchemes": [
-          {
-            "type": "oauth2",
-            "scopes": [
-              "mcp:tools"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "name": "hasdata_google_serp_product_getProductInformation",
-      "title": "google_serp_product: GET /",
-      "description": "Get Product Information\n\nPulls detailed product data from Google Shopping by productId with searchType (offers, specs, reviews) and rich filters (free shipping, used-condition, sort by price/total price/deals/seller rating, reviews count). Returns product title, images, price, ratings, specs, merchant offers (seller, shipping, condition, total price), and review text depending on searchType. Use for price intelligence, catalog enrichment, review mining, competitor spec comparison, and building shopping assistants that surface the cheapest or highest-rated offer.",
-      "inputSchema": {
-        "type": "object",
-        "properties": {
-          "productId": {
-            "type": "string",
-            "description": "The product ID to get results for."
-          },
-          "location": {
-            "type": "string",
-            "description": "Google canonical location for the search."
-          },
-          "uule": {
-            "type": "string",
-            "description": "The encoded location parameter."
-          },
-          "domain": {
-            "type": "string",
-            "description": "Google domain to use. Default is google.com. Provide one exact documented value (195 allowed), e.g. `google.ac`, `google.ad`."
-          },
-          "gl": {
-            "type": "string",
-            "description": "The two-letter country code for the country you want to limit the search to. Provide one exact documented value (245 allowed), e.g. `ac`, `af`."
-          },
-          "hl": {
-            "type": "string",
-            "description": "The two-letter language code for the language you want to use for the search. Provide one exact documented value (159 allowed), e.g. `af`, `ak`."
-          },
-          "searchType": {
-            "type": "string",
-            "enum": [
-              "offers",
-              "specs",
-              "reviews"
-            ],
-            "description": "Parameter for fetching specific product information, such as 'offers', 'specs', or 'reviews'."
-          },
-          "start": {
-            "type": "number",
-            "description": "This parameter specifies the number of search results to skip and is used for pagination. For example, a value of 0 (default) indicates the first page of results, 10 refers to the second page, and 20 to the third page.\n\nThis parameter is applicable only when `searchType=offers` is specified. For reviews pagination use `filter` parameter.\n"
-          },
-          "filter": {
-            "type": "string",
-            "description": "Filter parameter for refining search results. Supports various filters for offers and reviews. Multiple filters can be passed using a comma. The available filters are:\n\nOffers filters:\n- `freeship:1`: Show only products with free shipping.\n- `ucond:1`: Show only used products.\n- `scoring:p`: Sort by base price.\n- `scoring:tp`: Sort by total price.\n- `scoring:cpd`: Sort by current promotion deals (special offers).\n- `scoring:mrd`: Sort by seller's rating.\n\nReviews filters:\n- `rnum:{number}`: Number of results (100 is max).\n"
-          }
-        },
-        "required": [
-          "productId"
-        ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
       },
@@ -5805,6 +6002,85 @@
       }
     },
     {
+      "name": "hasdata_instagram_location_getInstagramLocation",
+      "title": "instagram_location: GET /",
+      "description": "Get Instagram Location\n\nFetches a public Instagram location page (instagram.com/explore/locations/<locationId>/), given its locationId or its URL, and returns the place's details (name, slug, category, exact postsCount, latitude/longitude, address, city, zip, phone, priceRange 1-4, and businessAccount with a hasdataProfileLink to the profile endpoint), its top posts (about 15-18, in the page's order) with like and comment counts, caption, hashtags, mentions, media, owner, timestamp, the place each post is tagged with and links to the comments and profile endpoints, and up to 20 nearby locations with their abbreviated post count (\"482K posts\") plus an extractedPosts integer and a hasdataLink back to this endpoint. Logged-out Instagram serves a single page of top posts, so there is no pagination or recent sort; a place without public top posts (often a small business) returns its details and nearby locations without posts. Location IDs come from the location page URL, from the location of a post returned by the comments endpoint, from the tagged places of this endpoint's posts, or from its nearbyLocations; Instagram offers no logged-out search of places by name. An unknown ID returns an error field instead of a location. Use to research venues and cities, track posting activity at a place, or discover nearby places.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "locationId": {
+            "type": "string",
+            "description": "The numeric ID of the Instagram location, as in `https://www.instagram.com/explore/locations/<locationId>/<slug>/`. It is also returned as `location.id` of a post by the Instagram Comments API and as `id` of the nearby places and tagged places in this API's response. Required unless `url` is set; when both are set, `locationId` is used."
+          },
+          "url": {
+            "type": "string",
+            "description": "The Instagram location page URL, for example `https://www.instagram.com/explore/locations/187579282061304/tao-chicago/`. The slug, query string (`?hl=en`) and `www.`/`m.` host are optional. Required unless `locationId` is set."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_instagram_popular_getInstagramPopular",
+      "title": "instagram_popular: GET /",
+      "description": "Get Instagram Popular Reels\n\nFetches the popular Reels Instagram shows on instagram.com/popular/<keyword> for a keyword or hashtag (hashtag pages redirect there), 12 per page in Instagram's ranking, and returns each reel with its position, play count, caption, hashtags, mentions, cover image, video URL, owner (username, id, verified flag, profile picture), and timestamp. Each reel carries a hasdataLink to the comments endpoint and a hasdataProfileLink to the profile endpoint for its owner. The first page also has Instagram's AI description of the keyword with its source links and up to 10 related keywords, each with a hasdataLink to this endpoint. The keyword is matched case-insensitively and a leading \"#\" is ignored. Supports token-based pagination via nextPageToken, usually up to about 90 reels per keyword. A keyword without popular reels returns an error field instead of reels. Use to discover trending content and creators for a topic, monitor hashtags, or build datasets of short-form video.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "keyword": {
+            "type": "string",
+            "description": "The keyword or hashtag to get popular Reels for, for example `austin` or `#austin`. Case and a leading `#` are ignored."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Defines the next page token. It is used for retrieving the next page results. Use the `nextPageToken` value returned by the previous response."
+          }
+        },
+        "required": [
+          "keyword"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_instagram_posts_getInstagramPosts",
       "title": "instagram_posts: GET /",
       "description": "Get Instagram Posts\n\nFetches the latest posts of a public Instagram account by username (handle) and returns each post with caption, hashtags, mentions, like and comment counts, image and video URLs, and timestamp; play counts are not included. Supports token-based pagination via nextPageToken to walk older posts. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of posts. Use to monitor competitor content, track engagement of creator posts, or build datasets of account content for vetting and analytics.",
@@ -5909,6 +6185,35 @@
         "required": [
           "handle"
         ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_instagram_trending_getInstagramTrending",
+      "title": "instagram_trending: GET /",
+      "description": "Get Instagram Trending\n\nFetches Instagram's logged-out popular page (instagram.com/popular/, the same as /explore/) and returns its sections in page order, each as { id, title } plus one list. Keyword sections (trending_now \"Trending now\", entertainment \"Pop culture moments\", get_inspired, learn_something_new, shop_the_trends, trending_month \"What's happening now\") return up to 12 keywords with position, keyword, displayName, postsCount when Instagram shows it, thumbnailUrl, featuredReel (shortcode, url, videoUrl), link to the Instagram page and hasdataLink to the Instagram Popular API for that keyword. The celebrities section (\"Profiles to look out for\") returns profiles with username, fullName, isVerified, followersCount, profilePicUrl and a hasdataLink to the Instagram Profile API. browse_categories (\"Find what you're into\") returns categories with name, keyword and a hasdataLink to the Popular API. Every listed keyword has an Instagram popular page, so it is a reliable source of keywords for the Popular API (a short term such as \"gta 6\" may have no page while \"gta 6 gameplay\" does). Takes no parameters. Use to monitor what trends on Instagram and to discover keywords and creators.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
       },
@@ -7581,6 +7886,369 @@
       }
     },
     {
+      "name": "hasdata_skyscanner_flights_getSkyscannerFlights",
+      "title": "skyscanner_flights: GET /",
+      "description": "Get Skyscanner Flights Results\n\nSearches Skyscanner for one-way, round-trip and multi-city flights (two to six legs) by origin, destination, dates, cabin class, passengers and children ages, with market, locale and currency controls (plus a gl country code that overrides the market), optional stop, bag, nearby-airport and lower-emission filters, and client-side sorting. Each itinerary comes back with a booking token; the search itself does not return per-seller booking options. Passing that booking token in booking mode returns the full grid of booking options for the single itinerary. Use for travel-planning and fare-monitoring agents.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "bookingToken": {
+            "type": "string",
+            "description": "A `bookingToken` returned on an itinerary from a flight search, which switches the endpoint to booking mode for that itinerary.\n"
+          },
+          "departureId": {
+            "type": "string",
+            "description": "The departure airport or city, as an IATA airport code, IATA city code or place name.\n"
+          },
+          "arrivalId": {
+            "type": "string",
+            "description": "The arrival airport or city, as an IATA airport code, IATA city code or place name.\n"
+          },
+          "outboundDate": {
+            "type": "string",
+            "description": "The outbound (departure) date of the trip.\n"
+          },
+          "returnDate": {
+            "type": "string",
+            "description": "The return date of the trip, used for a `roundTrip`.\n"
+          },
+          "flightType": {
+            "type": "string",
+            "enum": [
+              "oneWay",
+              "roundTrip",
+              "multiCity"
+            ],
+            "description": "Whether the trip is one-way, round-trip or multi-city.\n"
+          },
+          "multiCityJson": {
+            "type": "string",
+            "description": "A JSON array of 2 to 6 legs in travel order for a `multiCity` trip, each with `departureId`, `arrivalId` and `outboundDate`.\n"
+          },
+          "travelClass": {
+            "type": "string",
+            "enum": [
+              "economy",
+              "premiumEconomy",
+              "business",
+              "first"
+            ],
+            "description": "The cabin class for the flight.\n"
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "best",
+              "cheapest",
+              "fastest",
+              "outboundDepartureTime",
+              "returnDepartureTime"
+            ],
+            "description": "The order the itineraries are returned in.\n"
+          },
+          "stops": {
+            "type": "string",
+            "enum": [
+              "nonStop",
+              "oneStopOrFewer",
+              "twoStopsOrFewer"
+            ],
+            "description": "The maximum number of stops allowed per leg.\n"
+          },
+          "directOnly": {
+            "type": "boolean",
+            "description": "Whether to return only itineraries whose every leg is non-stop.\n"
+          },
+          "greenerOnly": {
+            "type": "boolean",
+            "description": "Whether to return only lower-emission itineraries.\n"
+          },
+          "hasCarryOnBag": {
+            "type": "boolean",
+            "description": "Whether to return only booking options that include a carry-on bag.\n"
+          },
+          "hasCheckedBag": {
+            "type": "boolean",
+            "description": "Whether to return only booking options that include a checked bag.\n"
+          },
+          "nearbyDepartureAirports": {
+            "type": "boolean",
+            "description": "Whether to also search airports near the departure location.\n"
+          },
+          "nearbyArrivalAirports": {
+            "type": "boolean",
+            "description": "Whether to also search airports near the arrival location.\n"
+          },
+          "adults": {
+            "type": "number",
+            "description": "The number of adult passengers (ages 16 and over).\n"
+          },
+          "childrenAges": {
+            "type": "string",
+            "description": "A comma-separated list of child passenger ages, each from 0 to 17.\n"
+          },
+          "gl": {
+            "type": "string",
+            "enum": [
+              "us",
+              "gb",
+              "de",
+              "fr",
+              "es",
+              "it",
+              "nl",
+              "ca",
+              "au",
+              "in",
+              "br",
+              "jp",
+              "sg",
+              "ae",
+              "mx"
+            ],
+            "description": "The country of the search, as a lowercase country code, which sets the sellers and prices.\n"
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "US",
+              "UK",
+              "DE",
+              "FR",
+              "ES",
+              "IT",
+              "NL",
+              "CA",
+              "AU",
+              "IN",
+              "BR",
+              "JP",
+              "SG",
+              "AE",
+              "MX"
+            ],
+            "description": "The market (point of sale) the search runs in, which sets the sellers and prices.\n"
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en-US",
+              "en-GB",
+              "de-DE",
+              "fr-FR",
+              "es-ES",
+              "it-IT",
+              "nl-NL",
+              "pt-BR",
+              "ja-JP"
+            ],
+            "description": "The language and region the results are localized to.\n"
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "GBP",
+              "EUR",
+              "CAD",
+              "AUD",
+              "INR",
+              "BRL",
+              "JPY",
+              "SGD",
+              "AED",
+              "MXN"
+            ],
+            "description": "The currency of returned prices.\n"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_skyscanner_hotels_getSkyscannerHotels",
+      "title": "skyscanner_hotels: GET /",
+      "description": "Get Skyscanner Hotels Results\n\nSearches Skyscanner for hotels by destination (a Skyscanner entity id or a city name resolved via autosuggest), check-in and check-out dates, number of adults and rooms, sort order, with market, locale and currency controls. Use for hotel price-monitoring and accommodation-comparison agents.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "entityId": {
+            "type": "string",
+            "description": "The Skyscanner destination entity id to search.\n"
+          },
+          "query": {
+            "type": "string",
+            "description": "A free-text destination to search, such as a city name.\n"
+          },
+          "checkInDate": {
+            "type": "string",
+            "description": "The check-in date of the stay.\n"
+          },
+          "checkOutDate": {
+            "type": "string",
+            "description": "The check-out date of the stay.\n"
+          },
+          "adults": {
+            "type": "number",
+            "description": "The number of adult guests.\n"
+          },
+          "rooms": {
+            "type": "number",
+            "description": "The number of rooms.\n"
+          },
+          "childrenAges": {
+            "type": "string",
+            "description": "A comma-separated list of child guest ages, each from 0 to 17.\n"
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "best",
+              "priceLow",
+              "priceHigh",
+              "rating",
+              "distance",
+              "stars"
+            ],
+            "description": "The order the hotels are returned in.\n"
+          },
+          "market": {
+            "type": "string",
+            "enum": [
+              "US",
+              "UK",
+              "DE",
+              "FR",
+              "ES",
+              "IT",
+              "NL",
+              "CA",
+              "AU",
+              "IN",
+              "BR",
+              "JP",
+              "SG",
+              "AE",
+              "MX"
+            ],
+            "description": "The market (point of sale) the search runs in, which sets the sellers and prices.\n"
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en-US",
+              "en-GB",
+              "de-DE",
+              "fr-FR",
+              "es-ES",
+              "it-IT",
+              "nl-NL",
+              "pt-BR",
+              "ja-JP"
+            ],
+            "description": "The language and region the results are localized to.\n"
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "GBP",
+              "EUR",
+              "CAD",
+              "AUD",
+              "INR",
+              "BRL",
+              "JPY",
+              "SGD",
+              "AED",
+              "MXN"
+            ],
+            "description": "The currency of returned prices.\n"
+          }
+        },
+        "required": [
+          "checkInDate",
+          "checkOutDate"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_skyscanner_hotels_place_getSkyscannerHotelPlace",
+      "title": "skyscanner_hotels_place: GET /",
+      "description": "Get Skyscanner Hotel Place Details\n\nFetches the full detail page for a single Skyscanner hotel from the opaque hotelToken that each Skyscanner Hotels API result carries. The token already encodes the hotel, stay dates, guest mix and localization, so no other search parameters are needed. When the hotel has no rooms available for the stay, the hotel card is still returned with a message in place of the booking options. Use for hotel price-comparison and accommodation-research agents.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "hotelToken": {
+            "type": "string",
+            "description": "The opaque `hotelToken` returned by a Skyscanner Hotels API result.\n"
+          }
+        },
+        "required": [
+          "hotelToken"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_tiktok_comments_getTikTokComments",
       "title": "tiktok_comments: GET /",
       "description": "Get TikTok Comments\n\nFetches the comments on a public TikTok video by its numeric video id, or the replies to a specific comment when commentId is given. Each comment returns text, like count, timestamp, reply count, and author (username, nickname, avatar, plus hasdataLink to the profile endpoint and hasdataPostsLink to the posts endpoint). The first page of top-level comments also returns `post` with the video's description, author, music, cover and video URLs, duration, hashtags, and its like, comment, share, play, and save counts. Supports token-based pagination via nextPageToken. Use for sentiment analysis, engagement research, or building comment datasets from a video discovered via the posts or search APIs.",
@@ -7602,6 +8270,79 @@
         },
         "required": [
           "videoId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tiktok_discover_getTikTokDiscover",
+      "title": "tiktok_discover: GET /",
+      "description": "Get TikTok Discover Videos\n\nReturns the videos TikTok shows on its discover page for a keyword (tiktok.com/discover/tiktok-trends), with authors linked to the Profile and Posts endpoints. Only keywords that have a discover page work; for free-text search use the TikTok Search endpoint. Videos depend on the country: set `country`, otherwise any country is used. To get the next page, pass `pagination.nextPageToken` back as `nextPageToken`. Use for trend research or building a topic's video dataset.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "keyword": {
+            "type": "string",
+            "description": "The discover page keyword, as words or as the page slug."
+          },
+          "country": {
+            "type": "string",
+            "enum": [
+              "US",
+              "CA",
+              "MX",
+              "BR",
+              "AR",
+              "CO",
+              "CL",
+              "GB",
+              "DE",
+              "FR",
+              "IT",
+              "ES",
+              "NL",
+              "PL",
+              "SE",
+              "IE",
+              "TR",
+              "JP",
+              "KR",
+              "ID",
+              "SG",
+              "TH",
+              "VN",
+              "PH",
+              "AU",
+              "IL"
+            ],
+            "description": "Country whose TikTok users see the videos."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Pagination token returned by the previous response."
+          }
+        },
+        "required": [
+          "keyword"
         ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
@@ -7753,15 +8494,266 @@
       }
     },
     {
+      "name": "hasdata_tiktok_shop_category_getTikTokShopCategory",
+      "title": "tiktok_shop_category: GET /",
+      "description": "Get TikTok Shop Category\n\nFetches a TikTok Shop (US) category by `categoryId` (the number at the end of a `shop.tiktok.com/us/c/...` URL) or by the category `url`; one of the two is required. The first page also returns the category, its breadcrumbs, subcategories (linked to this API) and recent reviews; later pages return only more `products`. Pass `pagination.nextPageToken` back as `nextPageToken` for the next page. Products link to the Product API and sellers to the Store API. Use it to browse a category, map the category tree or track what sells.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "categoryId": {
+            "type": "string",
+            "description": "TikTok Shop category id, the number at the end of a category URL."
+          },
+          "url": {
+            "type": "string",
+            "description": "TikTok Shop category URL."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Pagination token returned by the previous response."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tiktok_shop_product_getTikTokShopProduct",
+      "title": "tiktok_shop_product: GET /",
+      "description": "Get TikTok Shop Product\n\nFetches one TikTok Shop (US) product by `productId` (the number at the end of a `shop.tiktok.com/us/pdp/...` URL) or by the product `url`; one of the two is required. Categories link to the Category API and the shop to the Store API. Only products TikTok sells in the US are available. Use it for price monitoring, product research or competitor analysis.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "description": "TikTok Shop product id, the number at the end of a product URL."
+          },
+          "url": {
+            "type": "string",
+            "description": "TikTok Shop product URL."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tiktok_shop_search_searchTikTokShop",
+      "title": "tiktok_shop_search: GET /",
+      "description": "Search TikTok Shop\n\nSearches TikTok Shop (US) for `q`. `filters` lists the options TikTok offers for the query; each option's hasdataLink applies it and keeps the request's other options, so prefer those links over building `filterIds` by hand. TikTok applies filters loosely, so results can fall outside a filter. Pass `pagination.nextPageToken` back as `nextPageToken` for the next page. Products link to the Product API and sellers to the Store API. Use it for product research, price monitoring or trend discovery.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "Search query."
+          },
+          "sort": {
+            "type": "string",
+            "enum": [
+              "relevance",
+              "best_sellers",
+              "newest"
+            ],
+            "description": "Result order."
+          },
+          "deals": {
+            "type": "boolean",
+            "description": "Only products with a deal."
+          },
+          "categoryId": {
+            "type": "string",
+            "description": "Comma-separated category ids from the `Categories` filter options."
+          },
+          "minPrice": {
+            "type": "number",
+            "description": "Minimum price in US dollars."
+          },
+          "maxPrice": {
+            "type": "number",
+            "description": "Maximum price in US dollars."
+          },
+          "rating": {
+            "type": "number",
+            "enum": [
+              4
+            ],
+            "description": "Only products rated 4 stars and up."
+          },
+          "filterIds": {
+            "type": "string",
+            "description": "Comma-separated TikTok filter ids for options without a dedicated parameter."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Pagination token returned by the previous response."
+          }
+        },
+        "required": [
+          "q"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tiktok_shop_store_getTikTokShopStore",
+      "title": "tiktok_shop_store: GET /",
+      "description": "Get TikTok Shop Store\n\nFetches a TikTok Shop (US) store by `sellerId` (the number at the end of a `shop.tiktok.com/us/store/...` URL) or by the store `url`; one of the two is required. `sortOptions` carry hasdataLinks that re-sort the store. Pass `pagination.nextPageToken` back as `nextPageToken` for the next page. Products link to the Product API. Use it for competitor and seller research or to track a store's catalogue.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sellerId": {
+            "type": "string",
+            "description": "TikTok Shop seller id, the number at the end of a store URL."
+          },
+          "url": {
+            "type": "string",
+            "description": "TikTok Shop store URL."
+          },
+          "sort": {
+            "type": "string",
+            "enum": [
+              "best_sellers",
+              "new_releases",
+              "price_low_to_high",
+              "price_high_to_low"
+            ],
+            "description": "Product order in the store."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "Pagination token returned by the previous response."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_tiktok_transcript_getTikTokTranscript",
+      "title": "tiktok_transcript: GET /",
+      "description": "Get TikTok Video Transcript\n\nReturns the timed transcript of a public TikTok video by `videoId` or post `url`. Without `language`, the caption track in the video's original language is returned (usually TikTok's auto-generated speech recognition). `language` selects one of the video's own tracks, or has TikTok machine-translate the original caption into that language. Use to feed a video's spoken content into RAG/LLM pipelines, summaries, search indexes or translation workflows; pair with the TikTok Posts or Search endpoints to find videos.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "videoId": {
+            "type": "string",
+            "description": "The numeric id of the video. Required unless `url` is set."
+          },
+          "url": {
+            "type": "string",
+            "description": "The TikTok video URL. Required unless `videoId` is set."
+          },
+          "language": {
+            "type": "string",
+            "description": "Transcript language, such as `en`, `eng-US` or `es`; other languages are translated by TikTok."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_tripadvisor_place_getTripadvisorPlace",
       "title": "tripadvisor_place: GET /",
-      "description": "Get Tripadvisor Place Details\n\nFetches one Tripadvisor place by its numeric place ID (the `placeId` returned by the Tripadvisor Search API, or the number after `-d` or `-g` in a Tripadvisor URL) and returns `placeResult`, whose fields depend on its `type`. Every place carries name, link, description, rating, review count, ranking, photos, address, phone, website, email and GPS coordinates where Tripadvisor shows them. Hotels add star class, award, styles, subratings, prices by booking provider with the quoted dates, price range, amenities, room features and types, languages spoken, room count, walk score, an AI review summary with highlights, and nearby transit, airports, hotels, restaurants and attractions. Attractions add categories, duration, ticket price, opening hours, neighborhood, how to get there, featured tours, and nearby places; tours (attraction products) add highlights, languages, meeting point, inclusions, exclusions and the operator. Destinations add travel advice (tips and questions), suggested hotels, restaurants and attractions, itineraries, articles, guides, themed collections, related destinations and an FAQ. Use it to enrich search results, build travel and hospitality datasets, or monitor hotel prices and ratings.",
+      "description": "Get Tripadvisor Place Details\n\nFetches one Tripadvisor place by its numeric place ID: the `placeId` from the Tripadvisor Search API, or the number after `-d` or `-g` in a Tripadvisor URL. `placeResult` fields depend on `type`: destination, hotel, attraction, tour, restaurant or cruise ship. Hotel prices are per booking provider for the dates Tripadvisor quotes. A cruise ship's `reviewsList` holds only the first reviews on the page; use the Tripadvisor Reviews API for the rest. Use to enrich search results, build travel and hospitality datasets, or monitor hotel prices and ratings.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "placeId": {
             "type": "string",
-            "description": "Tripadvisor place ID, as returned by the Tripadvisor Search API. Works for destinations, hotels, attractions, tours and restaurants."
+            "description": "Tripadvisor place ID, as returned by the Tripadvisor Search API. Works for destinations, hotels, attractions, tours, restaurants and cruise ships."
           },
           "domain": {
             "type": "string",
@@ -8102,6 +9094,281 @@
         },
         "required": [
           "q"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_trustpilot_company_getTrustpilotCompany",
+      "title": "trustpilot_company: GET /",
+      "description": "Get Trustpilot Company\n\nFetches one company's Trustpilot profile by its `company` domain (the `{company}` in `trustpilot.com/review/{company}`, e.g. `www.amazon.com`; a full Trustpilot URL also works). Returns the company name, website, logo, about text and categories; the `trustScore`, star rating and `reviewsCount` (plus `reviewsLast12MonthsCount`); the rating distribution with the count and percentage for 1-5 stars; the claimed and verified flags; contact details (email, phone, address) when shown; and reply statistics (share of negative reviews replied to and typical reply time). Use `country` to read a specific Trustpilot country site. Use it for reputation monitoring, competitor benchmarking or review datasets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Company domain as in `trustpilot.com/review/{company}`, e.g. `www.amazon.com`. A full Trustpilot URL also works."
+          },
+          "country": {
+            "type": "string",
+            "enum": [
+              "www",
+              "uk",
+              "ca",
+              "ie",
+              "au",
+              "nz",
+              "de",
+              "at",
+              "ch",
+              "nl",
+              "fr",
+              "be",
+              "dk",
+              "es",
+              "it",
+              "no",
+              "se",
+              "fi",
+              "pl",
+              "pt",
+              "br",
+              "jp"
+            ],
+            "description": "Trustpilot country site to read the company from. Reviews are shared across sites; the country sets the default review language (e.g. `de` German, `br` Portuguese), which the `language` parameter can override. Default is `www` (English)."
+          }
+        },
+        "required": [
+          "company"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_trustpilot_reviews_getTrustpilotReviews",
+      "title": "trustpilot_reviews: GET /",
+      "description": "Get Trustpilot Reviews\n\nFetches a company's Trustpilot reviews by its `company` domain (the `{company}` in `trustpilot.com/review/{company}`, e.g. `www.amazon.com`; a full Trustpilot URL also works), 20 per page. The review language comes from `country` (e.g. `de` returns German reviews, `br` Portuguese; default is English), and an explicit `language` (ISO code such as `ru`, `ar`, `zh`, or `all` for every language) overrides it - `language` reaches languages that have no country site. Filter by `search` (keyword in the review text), star rating (`stars[]`, 1-5, OR-combined), `date` (last30days, last3months, last6months, last12months), `verified` (verified reviews only) and `withReplies` (only reviews the company replied to); sort by most recent (default) or most relevant. Returns `searchInformation.totalResults`, `pagination`, and per review the id, title, text, rating, published/experience/updated dates, language, verified and invited labels, useful count, link, the author (name, country, review count, avatar, profile link) and the company reply (text, date). Logged-out access is capped at 10 pages (200 reviews) per filter combination; split requests by language, stars or date to collect more. Use it for sentiment analysis, reputation monitoring or review datasets.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "Company domain as in `trustpilot.com/review/{company}`, e.g. `www.amazon.com`. A full Trustpilot URL also works."
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "mostRecent",
+              "mostRelevant"
+            ],
+            "description": "Review order."
+          },
+          "search": {
+            "type": "string",
+            "description": "Only reviews whose text matches this keyword, e.g. `delivery`."
+          },
+          "stars__": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "enum": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            "description": "Only reviews with these star ratings. Multiple values are combined with OR."
+          },
+          "date": {
+            "type": "string",
+            "enum": [
+              "last30days",
+              "last3months",
+              "last6months",
+              "last12months"
+            ],
+            "description": "Only reviews within this period."
+          },
+          "verified": {
+            "type": "boolean",
+            "description": "Only verified reviews."
+          },
+          "withReplies": {
+            "type": "boolean",
+            "description": "Only reviews the company replied to."
+          },
+          "page": {
+            "type": "number",
+            "description": "Page number, 20 reviews per page. Logged-out access is capped at 10 pages (200 reviews) per filter combination."
+          },
+          "country": {
+            "type": "string",
+            "enum": [
+              "www",
+              "uk",
+              "ca",
+              "ie",
+              "au",
+              "nz",
+              "de",
+              "at",
+              "ch",
+              "nl",
+              "fr",
+              "be",
+              "dk",
+              "es",
+              "it",
+              "no",
+              "se",
+              "fi",
+              "pl",
+              "pt",
+              "br",
+              "jp"
+            ],
+            "description": "Trustpilot country site to read the company from. Reviews are shared across sites; the country sets the default review language (e.g. `de` German, `br` Portuguese), which the `language` parameter can override. Default is `www` (English)."
+          },
+          "language": {
+            "type": "string",
+            "description": "Review language as an ISO code, e.g. `en`, `de`, `ru`, `ar`, or `all` for every language. Overrides the language implied by the country, and reaches languages that have no country site. Defaults to the country's language."
+          }
+        },
+        "required": [
+          "company"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_trustpilot_search_getTrustpilotSearch",
+      "title": "trustpilot_search: GET /",
+      "description": "Get Trustpilot Search\n\nSearches Trustpilot for companies by `query` (e.g. `amazon`, `nike`, or a category term), 10 companies per page. Filter by `trustscore` (3, 4 or 4.5 - companies rated at least that), `claimed` (only companies that claimed their Trustpilot profile) and `numberOfReviews` (25, 50, 100, 250 or 500 - companies with at least that many reviews). Returns `searchInformation.totalResults`, `pagination`, and per company the id, name, domain (the `{company}` you pass to the Trustpilot Company and Reviews APIs), Trustpilot link, website, stars, TrustScore, review count, location and categories. Use it to discover companies, build lead lists or benchmark competitors, then feed each domain into the Company or Reviews API.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Company name, domain or category to search for, e.g. `amazon`."
+          },
+          "trustscore": {
+            "type": "string",
+            "enum": [
+              "3",
+              "4",
+              "4.5"
+            ],
+            "description": "Only companies with at least this TrustScore."
+          },
+          "claimed": {
+            "type": "boolean",
+            "description": "Only companies that have claimed their Trustpilot profile."
+          },
+          "numberOfReviews": {
+            "type": "string",
+            "enum": [
+              "25",
+              "50",
+              "100",
+              "250",
+              "500"
+            ],
+            "description": "Only companies with at least this many reviews."
+          },
+          "page": {
+            "type": "number",
+            "description": "Page number, 10 companies per page."
+          },
+          "country": {
+            "type": "string",
+            "enum": [
+              "www",
+              "uk",
+              "ca",
+              "ie",
+              "au",
+              "nz",
+              "de",
+              "at",
+              "ch",
+              "nl",
+              "fr",
+              "be",
+              "dk",
+              "es",
+              "it",
+              "no",
+              "se",
+              "fi",
+              "pl",
+              "pt",
+              "br",
+              "jp"
+            ],
+            "description": "Trustpilot country site to read the company from. Reviews are shared across sites; the country sets the default review language (e.g. `de` German, `br` Portuguese), which the `language` parameter can override. Default is `www` (English)."
+          }
+        },
+        "required": [
+          "query"
         ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
@@ -9009,7 +10276,7 @@
     {
       "name": "hasdata_youtube_comments_getYoutubeComments",
       "title": "youtube_comments: GET /",
-      "description": "Get YouTube Comments\n\nReturns a page of top-level `comments` for a YouTube video or short identified by its 11-character `videoId` (`v`). Each comment carries its text, author (name, channel id, avatar, verified/creator flags), publish time, and raw + normalized like and reply counts. `pagination` carries the returned comment `count`, the video's total comment count (`totalCount` as shown, `extractedTotalCount` as a number), a `nextPageToken`, and a `hasdataLink` that calls this endpoint for the next page. To page through comments pass the `nextPageToken` from the response back as the `nextPageToken` parameter (the token is self-contained — `v` is not needed on continuation requests). Use to mine video comments for sentiment, feedback or moderation, or to build comment datasets.",
+      "description": "Get YouTube Comments\n\nReturns a page of top-level comments on a YouTube video or short. `sortBy=top` is YouTube's Top ranking, which varies between viewers and over time; `newest` is stable. The pinned comment (`pinned: true`) stays first in both. Replies are fetched separately: pass a comment's `replies.nextPageToken` as `nextPageToken` to get that thread's replies (one level deep, paginated on their own). `threadAvailable: false` means the comment was deleted or its replies are hidden, and the shown reply count can exceed the replies returned. Tokens are self-contained and keep their `sortBy`, so `v` and `sortBy` can be omitted with them. Use for sentiment, feedback or moderation analysis, or to build comment datasets.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -9025,6 +10292,14 @@
             "type": "string",
             "description": "The two-letter language code for the language you want to use for the search. Provide one exact documented value (159 allowed), e.g. `af`, `ak`."
           },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "top",
+              "newest"
+            ],
+            "description": "Comment order, `top` (YouTube's Top comments) or `newest`."
+          },
           "deviceType": {
             "type": "string",
             "enum": [
@@ -9035,7 +10310,7 @@
           },
           "nextPageToken": {
             "type": "string",
-            "description": "Token to fetch the next page of comments. Pass the `nextPageToken` from a previous response; omit it for the first page."
+            "description": "Next-page token from `pagination.nextPageToken`, or a comment's `replies.nextPageToken` to fetch its replies."
           }
         },
         "additionalProperties": false,
@@ -9596,5 +10871,5 @@
       }
     }
   ],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
