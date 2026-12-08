@@ -183,7 +183,7 @@ Standalone servers for this group: [google-search-mcp](https://github.com/HasDat
 | `duckduckgo_serp` | DuckDuckGo Search results |
 | `baidu_serp` | Baidu Search results |
 
-Standalone servers for this group: [bing-mcp](https://github.com/HasData/bing-mcp), [duckduckgo-mcp](https://github.com/HasData/duckduckgo-mcp).
+Standalone servers for this group: [bing-mcp](https://github.com/HasData/bing-mcp), [duckduckgo-mcp](https://github.com/HasData/duckduckgo-mcp), [baidu-mcp](https://github.com/HasData/baidu-mcp).
 
 ### AI answer engines
 
@@ -213,7 +213,7 @@ Standalone server for this group: [chatgpt-mcp](https://github.com/HasData/chatg
 | `tiktok_shop_category` | TikTok Shop category with its products |
 | `tiktok_shop_store` | TikTok Shop store with its products |
 
-Standalone servers for this group: [amazon-mcp](https://github.com/HasData/amazon-mcp), [walmart-mcp](https://github.com/HasData/walmart-mcp), [shopify-mcp](https://github.com/HasData/shopify-mcp).
+Standalone servers for this group: [amazon-mcp](https://github.com/HasData/amazon-mcp), [walmart-mcp](https://github.com/HasData/walmart-mcp), [shopify-mcp](https://github.com/HasData/shopify-mcp), [tiktok-shop-mcp](https://github.com/HasData/tiktok-shop-mcp).
 
 ### Real Estate
 
@@ -258,7 +258,7 @@ Standalone servers for this group: [indeed-mcp](https://github.com/HasData/indee
 | `skyscanner_hotels` | Skyscanner hotel search |
 | `skyscanner_hotels_place` | Skyscanner hotel details |
 
-Standalone servers for this group: [airbnb-mcp](https://github.com/HasData/airbnb-mcp), [booking-mcp](https://github.com/HasData/booking-mcp), [yelp-mcp](https://github.com/HasData/yelp-mcp), [yellowpages-mcp](https://github.com/HasData/yellowpages-mcp).
+Standalone servers for this group: [airbnb-mcp](https://github.com/HasData/airbnb-mcp), [booking-mcp](https://github.com/HasData/booking-mcp), [yelp-mcp](https://github.com/HasData/yelp-mcp), [yellowpages-mcp](https://github.com/HasData/yellowpages-mcp), [skyscanner-mcp](https://github.com/HasData/skyscanner-mcp).
 
 ### Company reviews
 
@@ -267,6 +267,8 @@ Standalone servers for this group: [airbnb-mcp](https://github.com/HasData/airbn
 | `trustpilot_search` | Trustpilot company search |
 | `trustpilot_company` | Trustpilot company profile |
 | `trustpilot_reviews` | Trustpilot company reviews |
+
+Standalone server for this group: [trustpilot-mcp](https://github.com/HasData/trustpilot-mcp).
 
 ### Social & Video
 
@@ -399,6 +401,7 @@ If your agent only needs one site, use its standalone server instead of the full
 |---|---|---|---|---|
 | Airbnb | [airbnb-mcp](https://github.com/HasData/airbnb-mcp) | `@hasdata/airbnb-mcp` | `hasdata-airbnb-mcp` | `airbnb` |
 | Amazon | [amazon-mcp](https://github.com/HasData/amazon-mcp) | `@hasdata/amazon-mcp` | `hasdata-amazon-mcp` | `amazon` |
+| Baidu | [baidu-mcp](https://github.com/HasData/baidu-mcp) | `@hasdata/baidu-mcp` | `hasdata-baidu-mcp` | `baidu` |
 | Bing | [bing-mcp](https://github.com/HasData/bing-mcp) | `@hasdata/bing-mcp` | `hasdata-bing-mcp` | `bing` |
 | Booking.com | [booking-mcp](https://github.com/HasData/booking-mcp) | `@hasdata/booking-mcp` | `hasdata-booking-mcp` | `booking` |
 | ChatGPT | [chatgpt-mcp](https://github.com/HasData/chatgpt-mcp) | `@hasdata/chatgpt-mcp` | `hasdata-chatgpt-mcp` | `chatgpt` |
@@ -417,7 +420,10 @@ If your agent only needs one site, use its standalone server instead of the full
 | Instagram | [instagram-mcp](https://github.com/HasData/instagram-mcp) | `@hasdata/instagram-mcp` | `hasdata-instagram-mcp` | `instagram` |
 | Redfin | [redfin-mcp](https://github.com/HasData/redfin-mcp) | `@hasdata/redfin-mcp` | `hasdata-redfin-mcp` | `redfin` |
 | Shopify | [shopify-mcp](https://github.com/HasData/shopify-mcp) | `@hasdata/shopify-mcp` | `hasdata-shopify-mcp` | `shopify` |
+| Skyscanner | [skyscanner-mcp](https://github.com/HasData/skyscanner-mcp) | `@hasdata/skyscanner-mcp` | `hasdata-skyscanner-mcp` | `skyscanner` |
 | TikTok | [tiktok-mcp](https://github.com/HasData/tiktok-mcp) | `@hasdata/tiktok-mcp` | `hasdata-tiktok-mcp` | `tiktok` |
+| TikTok Shop | [tiktok-shop-mcp](https://github.com/HasData/tiktok-shop-mcp) | `@hasdata/tiktok-shop-mcp` | `hasdata-tiktok-shop-mcp` | `tiktok_shop` |
+| Trustpilot | [trustpilot-mcp](https://github.com/HasData/trustpilot-mcp) | `@hasdata/trustpilot-mcp` | `hasdata-trustpilot-mcp` | `trustpilot` |
 | Walmart | [walmart-mcp](https://github.com/HasData/walmart-mcp) | `@hasdata/walmart-mcp` | `hasdata-walmart-mcp` | `walmart` |
 | Web Scraping | [web-scraping-mcp](https://github.com/HasData/web-scraping-mcp) | `@hasdata/web-scraping-mcp` | `hasdata-web-scraping-mcp` | `web_scraping` |
 | Yellow Pages | [yellowpages-mcp](https://github.com/HasData/yellowpages-mcp) | `@hasdata/yellowpages-mcp` | `hasdata-yellowpages-mcp` | `yellowpages` |
