@@ -53,9 +53,10 @@ async function rpc(method) {
 // as google_serp_serp. Strip the prefix and the verb suffix to compare like with like.
 // Monitoring tools are verbs on one resource (monitoring_monitors_getMonitor, _getCheck,
 // _getSnapshot), so stripping the verb would fold three tools into one name. They keep it.
+// The crawl tools (startCrawl, getCrawl, cancelCrawl) keep it for the same reason.
 const shortName = (n) => {
     const s = n.replace(/^hasdata_/, '');
-    return s.startsWith('monitoring_') ? s : s.replace(/_(get|perform|scrape|search)[A-Z].*$/, '');
+    return /^(monitoring|web_scraping_crawl)_/.test(s) ? s : s.replace(/_(get|perform|scrape|search|map)[A-Z].*$/, '');
 };
 
 // Only the Tools section. The prompts table and the resources summary further down use the

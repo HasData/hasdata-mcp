@@ -928,7 +928,7 @@
       "name": "google_travel_currency",
       "title": "google_travel: allowed currency values",
       "uri": "hasdata://google_travel/currency",
-      "description": "All 71 accepted values of `currency` (Parameter defines the currency of the returned prices)",
+      "description": "All 72 accepted values of `currency` (Parameter defines the currency of the returned prices)",
       "mimeType": "application/json"
     },
     {
@@ -950,6 +950,20 @@
       "title": "google_travel_flights: allowed stops values",
       "uri": "hasdata://google_travel_flights/stops",
       "description": "All 3 accepted values of `stops` (Restrict the number of stops (layovers) in the flight itinerary.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "google_travel_flights_calendar_type",
+      "title": "google_travel_flights_calendar: allowed type values",
+      "uri": "hasdata://google_travel_flights_calendar/type",
+      "description": "All 4 accepted values of `type` (The flight type, round trip by default or one way.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "google_travel_flights_calendar_travelClass",
+      "title": "google_travel_flights_calendar: allowed travelClass values",
+      "uri": "hasdata://google_travel_flights_calendar/travelClass",
+      "description": "All 8 accepted values of `travelClass` (The travel class, economy by default.)",
       "mimeType": "application/json"
     },
     {
@@ -1090,6 +1104,34 @@
       "title": "monitoring: allowed direction values",
       "uri": "hasdata://monitoring/direction",
       "description": "All 2 accepted values of `direction` ()",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "naver_searchType",
+      "title": "naver: allowed searchType values",
+      "uri": "hasdata://naver/searchType",
+      "description": "All 4 accepted values of `searchType` (The Naver results to return - the integrated search, the web documents list, the news tab or the video tab.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "naver_sortBy",
+      "title": "naver: allowed sortBy values",
+      "uri": "hasdata://naver/sortBy",
+      "description": "All 3 accepted values of `sortBy` (The order of the results, with oldest first for news only.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "naver_timePeriod",
+      "title": "naver: allowed timePeriod values",
+      "uri": "hasdata://naver/timePeriod",
+      "description": "All 12 accepted values of `timePeriod` (Limits results to the last hour (not for video), 2 to 6 hours (news only), day, week, month, 3 months, 6 months or year.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "naver_deviceType",
+      "title": "naver: allowed deviceType values",
+      "uri": "hasdata://naver/deviceType",
+      "description": "All 2 accepted values of `deviceType` (The device whose search results to return.)",
       "mimeType": "application/json"
     },
     {
@@ -1369,7 +1411,7 @@
       "name": "tiktok_country",
       "title": "tiktok: allowed country values",
       "uri": "hasdata://tiktok/country",
-      "description": "All 26 accepted values of `country` (Country whose TikTok users see the videos.)",
+      "description": "All 26 accepted values of `country` (Routes the request through this country, so TikTok shows the videos its users there see. Without it, any country is used. TikTok groups countries into regions, so nearby countries often return mostly the same videos (for example `GB`, `DE` and `FR`).)",
       "mimeType": "application/json"
     },
     {
@@ -1380,9 +1422,9 @@
       "mimeType": "application/json"
     },
     {
-      "name": "tiktok_shop_search_sort",
-      "title": "tiktok_shop_search: allowed sort values",
-      "uri": "hasdata://tiktok_shop_search/sort",
+      "name": "tiktok_shop_sort",
+      "title": "tiktok_shop: allowed sort values",
+      "uri": "hasdata://tiktok_shop/sort",
       "description": "All 3 accepted values of `sort` (Result order.)",
       "mimeType": "application/json"
     },
@@ -1391,13 +1433,6 @@
       "title": "tiktok_shop: allowed rating values",
       "uri": "hasdata://tiktok_shop/rating",
       "description": "All 1 accepted values of `rating` (Only products rated 4 stars and up.)",
-      "mimeType": "application/json"
-    },
-    {
-      "name": "tiktok_shop_store_sort",
-      "title": "tiktok_shop_store: allowed sort values",
-      "uri": "hasdata://tiktok_shop_store/sort",
-      "description": "All 4 accepted values of `sort` (Product order in the store.)",
       "mimeType": "application/json"
     },
     {
@@ -1520,10 +1555,17 @@
       "mimeType": "application/json"
     },
     {
+      "name": "web_scraping_outputFormat",
+      "title": "web_scraping: allowed outputFormat values",
+      "uri": "hasdata://web_scraping/outputFormat",
+      "description": "All 3 accepted values of `outputFormat` (The formats to return each page in, `markdown` by default. `html` comes as a link to the file with the whole page, which opens with your API key.)",
+      "mimeType": "application/json"
+    },
+    {
       "name": "web_scraping_proxyType",
       "title": "web_scraping: allowed proxyType values",
       "uri": "hasdata://web_scraping/proxyType",
-      "description": "All 2 accepted values of `proxyType` (Type of proxy to use.)",
+      "description": "All 2 accepted values of `proxyType` (The proxy type to start with. A page it cannot open is retried on other proxies at the same price.)",
       "mimeType": "application/json"
     },
     {
@@ -1936,6 +1978,14 @@
             "type": "string",
             "description": "Postal code of the delivery location."
           },
+          "deliveryCity": {
+            "type": "string",
+            "description": "City of the delivery location."
+          },
+          "deliveryArea": {
+            "type": "string",
+            "description": "Area within the delivery city."
+          },
           "shippingLocation": {
             "type": "string",
             "description": "The two-letter country code to define the country of the delivery address. Provide one exact documented value (238 allowed), e.g. `AU`, `CA`."
@@ -2045,6 +2095,14 @@
           "deliveryZip": {
             "type": "string",
             "description": "Postal code of the delivery location."
+          },
+          "deliveryCity": {
+            "type": "string",
+            "description": "City of the delivery location."
+          },
+          "deliveryArea": {
+            "type": "string",
+            "description": "Area within the delivery city."
           },
           "shippingLocation": {
             "type": "string",
@@ -4098,7 +4156,7 @@
     {
       "name": "hasdata_google_maps_reviews_getMapReviews",
       "title": "google_maps_reviews: GET /",
-      "description": "Get Map Reviews\n\nPaginated fetch of Google Maps reviews for a place by dataId or placeId, with sort (mostRelevant, newestFirst, ratingHigh, ratingLow), topicId filter, and language. Returns per-review author name and profile link, star rating, text, published/relative date, likes count, owner response, attached photos, and local-guide flag. Use for reputation management, sentiment and topic mining, competitor review benchmarking, and feeding review data into summarization or trust-score LLMs.",
+      "description": "Get Map Reviews\n\nFetches the reviews of a Google Maps place, for reputation, sentiment and topic analysis. `dataId` or `placeId` comes from the Google Maps Search API. Pass `topics[].id` from a previous response as `topicId` to keep only reviews about that topic, and pass `pagination.nextPageToken` back for the next page. Photo and video links are temporary Google URLs that stop working after a while, so download any media you need to keep.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -4889,6 +4947,18 @@
             "type": "string",
             "description": "The encoded location parameter."
           },
+          "lat": {
+            "type": "number",
+            "description": "GPS latitude for the search origin."
+          },
+          "lon": {
+            "type": "number",
+            "description": "GPS longitude for the search origin."
+          },
+          "radius": {
+            "type": "number",
+            "description": "Radius around the search origin in meters."
+          },
           "domain": {
             "type": "string",
             "description": "Google domain to use. Default is google.com. Provide one exact documented value (195 allowed), e.g. `google.ac`, `google.ad`."
@@ -5253,7 +5323,7 @@
           },
           "currency": {
             "type": "string",
-            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (71 allowed), e.g. `ALL`, `DZD`."
+            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (72 allowed), e.g. `ALL`, `DZD`."
           },
           "travelClass": {
             "type": "string",
@@ -5318,6 +5388,10 @@
             "type": "number",
             "description": "Number of carry-on bags per passenger.\n"
           },
+          "checkedBags": {
+            "type": "number",
+            "description": "Number of checked bags per passenger, with the airlines' bag fees included in prices.\n"
+          },
           "maxPrice": {
             "type": "number",
             "description": "Maximum price limit for the flight search, in the selected currency.\n"
@@ -5352,7 +5426,7 @@
           },
           "deepSearch": {
             "type": "boolean",
-            "description": "Enable deep search. Returns the same results as Google Flights in a browser, but takes longer to respond. Default is `false`.\n"
+            "description": "Loads the expanded Other Flights list (equivalent to clicking \"View more flights\"), as default search already returns live browser results. Default is `false`.\n"
           },
           "departureToken": {
             "type": "string",
@@ -5361,6 +5435,113 @@
           "bookingToken": {
             "type": "string",
             "description": "Used to request booking options for selected flights. This token is found in the flight results and cannot be used with `departureToken`.\n"
+          }
+        },
+        "required": [
+          "departureId",
+          "arrivalId",
+          "outboundDate"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_google_travel_flights_calendar_getGoogleFlightsCalendar",
+      "title": "google_travel_flights_calendar: GET /",
+      "description": "Get Google Flights Calendar Prices\n\nPrices a whole range of travel dates in one call, so use it instead of one Google Flights search per date when the dates are flexible. A request covers at most 200 date combinations (departure days times return days or trip lengths) and departures from today to 330 days ahead; split larger ranges into several calls. Days Google has no fare for are missing from `calendar`, though flights may still exist on them, and `price` is the total for the whole party.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "departureId": {
+            "type": "string",
+            "description": "The departure airport IATA code (`LHR`) or location kgmid (`/m/04jpl`), comma-separated for several, priced at the cheapest of them."
+          },
+          "arrivalId": {
+            "type": "string",
+            "description": "The arrival airport IATA code (`JFK`) or location kgmid (`/m/02_286`), comma-separated for several."
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "1",
+              "roundTrip",
+              "2",
+              "oneWay"
+            ],
+            "description": "The flight type, round trip by default or one way."
+          },
+          "outboundDate": {
+            "type": "string",
+            "description": "The departure date (`2027-02-01`) or window (`2027-02-01,2027-02-28`), between today and 330 days ahead."
+          },
+          "returnDate": {
+            "type": "string",
+            "description": "The return date or window priced against every departure, ending no earlier than the first departure; cannot be combined with `tripLength`."
+          },
+          "tripLength": {
+            "type": "string",
+            "description": "The days between departure and return, exact (`7`, the default) or a range (`5,9`); cannot be combined with `returnDate`."
+          },
+          "travelClass": {
+            "type": "string",
+            "enum": [
+              "1",
+              "economy",
+              "2",
+              "premiumEconomy",
+              "3",
+              "business",
+              "4",
+              "first"
+            ],
+            "description": "The travel class, economy by default."
+          },
+          "adults": {
+            "type": "number",
+            "description": "The number of adults; prices cover the whole party of up to 9."
+          },
+          "children": {
+            "type": "number",
+            "description": "The number of children."
+          },
+          "infantsInSeat": {
+            "type": "number",
+            "description": "The number of infants in their own seat."
+          },
+          "infantsOnLap": {
+            "type": "number",
+            "description": "The number of infants on an adult's lap."
+          },
+          "gl": {
+            "type": "string",
+            "description": "The two-letter country code for the country you want to limit the search to. Provide one exact documented value (245 allowed), e.g. `ac`, `af`."
+          },
+          "hl": {
+            "type": "string",
+            "description": "The two-letter language code for the language you want to use for the search. Provide one exact documented value (159 allowed), e.g. `af`, `ak`."
+          },
+          "currency": {
+            "type": "string",
+            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (72 allowed), e.g. `ALL`, `DZD`."
           }
         },
         "required": [
@@ -5511,7 +5692,7 @@
           },
           "currency": {
             "type": "string",
-            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (71 allowed), e.g. `ALL`, `DZD`."
+            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (72 allowed), e.g. `ALL`, `DZD`."
           }
         },
         "required": [
@@ -5569,7 +5750,7 @@
           },
           "currency": {
             "type": "string",
-            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (71 allowed), e.g. `ALL`, `DZD`."
+            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (72 allowed), e.g. `ALL`, `DZD`."
           },
           "adults": {
             "type": "number",
@@ -5729,6 +5910,76 @@
           "q",
           "checkInDate",
           "checkOutDate"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_google_travel_hotels_calendar_getGoogleHotelsCalendar",
+      "title": "google_travel_hotels_calendar: GET /",
+      "description": "Get Google Hotels Calendar Prices\n\nPrices one property for every check-in date of a range in one call, so use it instead of one Google Hotels search per date when the dates are flexible. Take `propertyToken` from a Google Hotels API result. Dates without a price are missing from `calendar`; when no date has one, for instance because the property does not sell stays of the requested length, the response carries `error` instead. `beforeTaxesFees` leaves out taxes but still includes fees, as Google shows it.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "propertyToken": {
+            "type": "string",
+            "description": "The property's token, returned with each property by the Google Hotels API."
+          },
+          "checkInDate": {
+            "type": "string",
+            "description": "The check-in date (`2027-03-01`) or window (`2027-03-01,2027-03-31`), between today and 365 days ahead."
+          },
+          "nights": {
+            "type": "number",
+            "description": "The length of each stay in nights, 1 by default."
+          },
+          "adults": {
+            "type": "number",
+            "description": "The number of adult guests, 2 by default."
+          },
+          "children": {
+            "type": "number",
+            "description": "The number of child guests; adults and children together cannot exceed 6."
+          },
+          "childrenAges": {
+            "type": "string",
+            "description": "The children's ages, comma-separated (`5,8`), one per child."
+          },
+          "gl": {
+            "type": "string",
+            "description": "The two-letter country code for the country you want to limit the search to. Provide one exact documented value (245 allowed), e.g. `ac`, `af`."
+          },
+          "hl": {
+            "type": "string",
+            "description": "The two-letter language code for the language you want to use for the search. Provide one exact documented value (159 allowed), e.g. `af`, `ak`."
+          },
+          "currency": {
+            "type": "string",
+            "description": "Parameter defines the currency of the returned prices Provide one exact documented value (72 allowed), e.g. `ALL`, `DZD`."
+          }
+        },
+        "required": [
+          "propertyToken",
+          "checkInDate"
         ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
@@ -5957,15 +6208,57 @@
       }
     },
     {
+      "name": "hasdata_instagram_audio_getInstagramAudio",
+      "title": "instagram_audio: GET /",
+      "description": "Get Instagram Audio\n\nFetches a public Instagram sound and the paginated reels using it by `audioId` or audio page URL, resolving both licensed music cluster IDs and creator original sound asset IDs. Either `audioId` or `url` is required; when both are supplied, `audioId` takes precedence. Use `music.audioId` or `music.hasdataLink` from Post, Posts, Reels, or Comments responses as input. Continuation pages fetched with `nextPageToken` omit the top-level `audio` object and return only subsequent `reels` and pagination cursors. Use to track trending sounds, collect downloadable audio streams, or discover creators using a track.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "audioId": {
+            "type": "string",
+            "description": "The numeric Instagram audio ID (from the audio page URL or `music.audioId` in other Instagram APIs)."
+          },
+          "url": {
+            "type": "string",
+            "description": "The Instagram audio page URL."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "The token from `pagination.nextPageToken` of the previous response to fetch the next page."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_instagram_comments_getInstagramComments",
       "title": "instagram_comments: GET /",
-      "description": "Get Instagram Comments\n\nFetches the comments on a public Instagram post or reel from its URL (`/p/`, `/reel/` or `/tv/` links, with or without the username segment). The first page returns the post (id, shortcode, caption, hashtags, mentions, likes and comments counts, owner, hasdataReelsLink to the reels endpoint for the owner, display image, images, video URL, DASH manifest, hasAudio flag, tagged location, and every carousel item as childPosts) plus the first comments; with includeMusic=true the post also carries music (audioId, artistName, songName) for the reel's licensed track or original sound; later pages return comments only. Each comment has text, timestamp, like count, reply count, and owner (username, verified flag, profile picture, hasdataLink to the profile endpoint). Supports token-based pagination via nextPageToken. Instagram sizes pages server-side (about 10 to 15 comments). Use for sentiment analysis, engagement research, or building comment datasets from posts discovered via the posts API, whose items carry a hasdataLink to this endpoint.",
+      "description": "Get Instagram Comments\n\nFetches comments on a public Instagram post or reel from its URL (`/p/`, `/reel/`, `/reels/`, `/tv/`, `/feature/`, or `/share/` links). The first page returns the post details alongside the initial comments (including full post fallback if Instagram gates the HTML view), while continuation pages fetched with `nextPageToken` return comments only. Pass `includeMusic=true` on the first page to fetch licensed or original sound metadata in `post.music` (ignored on continuation pages). Items carry cross-links to the Post, Reels, Audio, Location, Popular, and Profile APIs. Use for sentiment analysis, engagement research, or comment collection.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "url": {
             "type": "string",
-            "description": "The URL of the Instagram post or reel, for example `https://www.instagram.com/p/Ddjis3vETcP/` or `https://www.instagram.com/instagram/reel/DcymgItMFao/`."
+            "description": "The URL of a public Instagram post, reel, TV, feature, or share link."
           },
           "nextPageToken": {
             "type": "string",
@@ -6081,9 +6374,47 @@
       }
     },
     {
+      "name": "hasdata_instagram_post_getInstagramPost",
+      "title": "instagram_post: GET /",
+      "description": "Get Instagram Post\n\nFetches a public Instagram post, reel, carousel, longform `/feature/` video, or `/share/` link by URL or shortcode, including partnership sponsors, audio metadata, and `/feature/` episode titles. Either `url` or `shortcode` is required; when both are supplied, `shortcode` wins unless `url` is a `/share/` or `/feature/` link. Carries cross-links to Instagram Comments, Audio, Profile, Location, and Popular APIs (carousel `childPosts` omit per-item API links). Use to inspect single-post performance, sponsors, music, or resolve `/share/` links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The public Instagram post, reel, TV, feature, or share URL."
+          },
+          "shortcode": {
+            "type": "string",
+            "description": "The Instagram post or reel shortcode."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "name": "hasdata_instagram_posts_getInstagramPosts",
       "title": "instagram_posts: GET /",
-      "description": "Get Instagram Posts\n\nFetches the latest posts of a public Instagram account by username (handle) and returns each post with caption, hashtags, mentions, like and comment counts, image and video URLs, and timestamp; play counts are not included. Supports token-based pagination via nextPageToken to walk older posts. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of posts. Use to monitor competitor content, track engagement of creator posts, or build datasets of account content for vetting and analytics.",
+      "description": "Get Instagram Posts\n\nFetches the latest posts of a public Instagram account by handle using token-based pagination (`nextPageToken`). Enriches video, partnership, sponsorship, music, location, and topic data alongside captions and engagement counts, with cross-links to Instagram Comments, Post, Audio, Location, Popular, and Profile APIs. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of posts. Use to monitor competitor content, track creator partnerships, or build account content datasets.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -6128,7 +6459,7 @@
     {
       "name": "hasdata_instagram_profile_getInstagramProfile",
       "title": "instagram_profile: GET /",
-      "description": "Get Instagram Profile\n\nFetches a public Instagram profile by username (handle) and returns full name, biography, external link, profile picture URL, followers count, following count, and verified/private flags. Public profiles also carry hasdataReelsLink to the reels endpoint for the same handle (private accounts get none). Use to enrich CRM/lead records, verify influencer reach before outreach, monitor competitor accounts, or build datasets of creator metadata for vetting and analytics.",
+      "description": "Get Instagram Profile\n\nFetches a public Instagram profile by username (handle), mining contact emails and phone numbers from bio text and external links (including mailto:, tel:, wa.me, whatsapp.com, viber://, and wrapped l.instagram.com redirects). Public accounts also include hasdataReelsLink and hasdataPostsLink to pivot directly into the account's reels and posts (private accounts omit them), plus recent posts and story highlights. Use to enrich CRM/lead records, extract commercial contacts, verify influencer reach, monitor competitors, or build datasets of creator metadata.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -6165,7 +6496,7 @@
     {
       "name": "hasdata_instagram_reels_getInstagramReels",
       "title": "instagram_reels: GET /",
-      "description": "Get Instagram Reels\n\nFetches the Reels of a public Instagram account by username (handle), in Reels tab order (newest first, collab reels included), and returns each reel with play, like and comment counts, caption, hashtags, mentions, cover image, video URL, owner, tagged users, and timestamp. Each reel carries a hasdataLink to the comments endpoint. Supports token-based pagination via nextPageToken to walk older reels. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of reels. Use to track reel performance (plays) of creators and competitors, or to build datasets of short-form video content; use the posts API for photos and carousels.",
+      "description": "Get Instagram Reels\n\nFetches the Reels of a public Instagram account by handle in Reels tab order (newest first, collab reels included), supporting token-based pagination via `nextPageToken`. Returns play, like, and comment counts, sound metadata with downloadable audio links, sponsorships, topics, and cross-links to the Comments, Post, Audio, and Profile APIs. Private accounts and handles that do not exist or are hidden from logged-out viewers return an error field instead of reels. Use to track reel performance, music usage, and partnerships; use the Posts API for photos and carousels.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -7057,6 +7388,100 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_naver_serp_getNaverSearchResults",
+      "title": "naver_serp: GET /",
+      "description": "Get Naver Search Results\n\nSearches Naver, the main search engine in South Korea, so Korean-language queries return the fullest results. Naver honours `site:` in the query but ignores `-word` exclusions and quoted phrases. `oldest` sorting and the 2 to 6 hour periods work only for news, the video tab has no 1 hour period and no custom dates, and `timePeriod` cannot be combined with `dateFrom`/`dateTo`.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "The search term, which may include the `site:` operator."
+          },
+          "searchType": {
+            "type": "string",
+            "enum": [
+              "all",
+              "web",
+              "news",
+              "video"
+            ],
+            "description": "The Naver results to return - the integrated search, the web documents list, the news tab or the video tab."
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "relevance",
+              "latest",
+              "oldest"
+            ],
+            "description": "The order of the results, with oldest first for news only."
+          },
+          "timePeriod": {
+            "type": "string",
+            "enum": [
+              "1h",
+              "2h",
+              "3h",
+              "4h",
+              "5h",
+              "6h",
+              "1d",
+              "1w",
+              "1m",
+              "3m",
+              "6m",
+              "1y"
+            ],
+            "description": "Limits results to the last hour (not for video), 2 to 6 hours (news only), day, week, month, 3 months, 6 months or year."
+          },
+          "dateFrom": {
+            "type": "string",
+            "description": "The earliest publication date of the results, except for video."
+          },
+          "dateTo": {
+            "type": "string",
+            "description": "The latest publication date of the results, except for video."
+          },
+          "deviceType": {
+            "type": "string",
+            "enum": [
+              "desktop",
+              "mobile"
+            ],
+            "description": "The device whose search results to return."
+          },
+          "page": {
+            "type": "number",
+            "description": "The page number of the results."
+          }
+        },
+        "required": [
+          "q"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
       },
       "execution": {
         "taskSupport": "forbidden"
@@ -8296,7 +8721,7 @@
     {
       "name": "hasdata_tiktok_discover_getTikTokDiscover",
       "title": "tiktok_discover: GET /",
-      "description": "Get TikTok Discover Videos\n\nReturns the videos TikTok shows on its discover page for a keyword (tiktok.com/discover/tiktok-trends), with authors linked to the Profile and Posts endpoints. Only keywords that have a discover page work; for free-text search use the TikTok Search endpoint. Videos depend on the country: set `country`, otherwise any country is used. To get the next page, pass `pagination.nextPageToken` back as `nextPageToken`. Use for trend research or building a topic's video dataset.",
+      "description": "Get TikTok Discover Videos\n\nReturns the videos TikTok shows on its discover page for a keyword (tiktok.com/discover/tiktok-trends), with authors linked to the Profile and Posts endpoints. Only keywords that have a discover page work; for free-text search use the TikTok Search endpoint. Videos depend on the country the request exits from: set `country` to route through that country, otherwise any country is used. TikTok groups countries into regions, so nearby countries often return mostly the same videos. To get the next page, pass `pagination.nextPageToken` back as `nextPageToken`. Use for trend research or building a topic's video dataset.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -8334,7 +8759,7 @@
               "AU",
               "IL"
             ],
-            "description": "Country whose TikTok users see the videos."
+            "description": "Routes the request through this country, so TikTok shows the videos its users there see. Without it, any country is used. TikTok groups countries into regions, so nearby countries often return mostly the same videos (for example `GB`, `DE` and `FR`)."
           },
           "nextPageToken": {
             "type": "string",
@@ -8653,7 +9078,7 @@
     {
       "name": "hasdata_tiktok_shop_store_getTikTokShopStore",
       "title": "tiktok_shop_store: GET /",
-      "description": "Get TikTok Shop Store\n\nFetches a TikTok Shop (US) store by `sellerId` (the number at the end of a `shop.tiktok.com/us/store/...` URL) or by the store `url`; one of the two is required. `sortOptions` carry hasdataLinks that re-sort the store. Pass `pagination.nextPageToken` back as `nextPageToken` for the next page. Products link to the Product API. Use it for competitor and seller research or to track a store's catalogue.",
+      "description": "Get TikTok Shop Store\n\nFetches a TikTok Shop (US) store by `sellerId` (the number at the end of a `shop.tiktok.com/us/store/...` URL) or by the store `url`; one of the two is required. Pass `pagination.nextPageToken` back as `nextPageToken` for the next page. Products link to the Product API. Use it for competitor and seller research or to track a store's catalogue.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -8664,16 +9089,6 @@
           "url": {
             "type": "string",
             "description": "TikTok Shop store URL."
-          },
-          "sort": {
-            "type": "string",
-            "enum": [
-              "best_sellers",
-              "new_releases",
-              "price_low_to_high",
-              "price_high_to_low"
-            ],
-            "description": "Product order in the store."
           },
           "nextPageToken": {
             "type": "string",
@@ -9611,6 +10026,382 @@
             "description": "Walmart filter in the `name:value` form, for example `brand:Great Value`. Every value available for a query is listed in the facets block of the response, each one carrying the exact string to send back here, so a first unfiltered request tells you what can be filtered on. To combine filters, put each one on its own line. The double-pipe form Walmart's own urls use `brand:Great Value||retailer_type:Walmart` is also accepted."
           }
         },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_web_scraping_crawl_cancelCrawl",
+      "title": "web_scraping_crawl: DELETE /scrape/web/crawl/{id}",
+      "description": "Cancel a crawl\n\nCancels a running crawl. The pages it has already scraped stay readable with getCrawl and stay charged; nothing is charged after that. A crawl that is already over is not changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_web_scraping_crawl_getCrawl",
+      "title": "web_scraping_crawl: GET /scrape/web/crawl/{id}",
+      "description": "Get a crawl\n\nReturns the status of a crawl started with startCrawl and a portion of its pages with their content. The crawl is over when status is finished, cancelled or failed. Every page comes with its whole content, so ask for a few pages at a time with `limit` (5 is a good start) instead of the default 25. Pass pagination.nextPageToken back to read the next portion; it is absent when no more pages are ready.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "number"
+          },
+          "limit": {
+            "type": "number",
+            "description": "The most pages to return."
+          },
+          "nextPageToken": {
+            "type": "string",
+            "description": "The `pagination.nextPageToken` of the previous response."
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_web_scraping_crawl_startCrawl",
+      "title": "web_scraping_crawl: POST /scrape/web/crawl",
+      "description": "Start a crawl\n\nStarts a background crawl of a website from one URL. It follows the links on the same site up to `limit` pages and `maxDepth` links away, and returns a crawl id at once. Poll getCrawl with that id for the status and the page content (markdown by default). Narrow it with includePaths and excludePaths, and set jsRendering to false for static sites, which costs 1 credit per page instead of 10 (5 instead of 15 on residential proxies). Set `limit` to what you need, because every opened page is charged. For a list of URLs without content use mapWebsite; for one page use scrapeWebPage.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The page to start from. Only links on the same site are followed, with or without `www`. If the site redirects to another domain, pass the final address."
+          },
+          "limit": {
+            "type": "number",
+            "description": "The most pages to visit, failed pages included."
+          },
+          "maxDepth": {
+            "type": "number",
+            "description": "How many links away from the start page to go. With `0` only the start page is scraped."
+          },
+          "includePaths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Follow only the links whose path matches one of these patterns. `*` stands for any characters, for example `/blog/*`. A pattern starts with `/` or `*`, and sees the query string only when it contains `?`. The start page is always scraped.\n"
+          },
+          "excludePaths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Never follow the links whose path matches one of these patterns. Wins over `includePaths`."
+          },
+          "includeSubdomains": {
+            "type": "boolean",
+            "description": "Whether to follow links to the subdomains of the start page's site too."
+          },
+          "outputFormat": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "markdown",
+                "html",
+                "text"
+              ]
+            },
+            "description": "The formats to return each page in, `markdown` by default. `html` comes as a link to the file with the whole page, which opens with your API key."
+          },
+          "jsRendering": {
+            "type": "boolean",
+            "description": "Whether to render pages in a browser. Without it a page costs less: 1 credit instead of 10, or 5 instead of 15 on residential proxies."
+          },
+          "proxyType": {
+            "type": "string",
+            "enum": [
+              "datacenter",
+              "residential"
+            ],
+            "description": "The proxy type to start with. A page it cannot open is retried on other proxies at the same price."
+          },
+          "proxyCountry": {
+            "type": "string",
+            "enum": [
+              "US",
+              "UK",
+              "DE",
+              "IE",
+              "FR",
+              "IT",
+              "SE",
+              "BR",
+              "CA",
+              "JP",
+              "SG",
+              "IN",
+              "ID",
+              "IL"
+            ],
+            "description": "Optional proxy country code."
+          },
+          "webhook": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "description": "An `https` address."
+              },
+              "events": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "scraper.job.started",
+                    "scraper.data.scraped",
+                    "scraper.job.finished"
+                  ]
+                }
+              },
+              "headers": {
+                "type": "object",
+                "additionalProperties": {},
+                "description": "Headers to send with every event."
+              }
+            },
+            "required": [
+              "url",
+              "events"
+            ],
+            "additionalProperties": false,
+            "description": "Where to send events of the crawl."
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {},
+            "description": "Custom headers to send with each page request."
+          },
+          "extractRules": {
+            "type": "object",
+            "additionalProperties": {},
+            "description": "CSS selectors to extract from each page, for example `{ \"heading\": \"h1\" }`."
+          },
+          "aiExtractRules": {
+            "type": "object",
+            "additionalProperties": {},
+            "description": "What AI should extract from each page, in the format of the Web Scraping API. Adds 10 credits per page (9 without JS rendering on a datacenter proxy)."
+          },
+          "extractEmails": {
+            "type": "boolean",
+            "description": "Whether to return the emails found on each page."
+          },
+          "extractLinks": {
+            "type": "boolean",
+            "description": "Whether to return all links of each page."
+          },
+          "extractMeta": {
+            "type": "boolean",
+            "description": "Whether to return the meta tags of each page."
+          },
+          "includeOnlyTags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CSS selectors of the only elements to keep."
+          },
+          "excludeTags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "CSS selectors of the elements to remove."
+          },
+          "removeBase64Images": {
+            "type": "boolean",
+            "description": "Whether to remove base64 images from the content."
+          },
+          "screenshot": {
+            "type": "boolean",
+            "description": "Whether to take a screenshot of each page. Needs JS rendering."
+          },
+          "wait": {
+            "type": "number",
+            "description": "Milliseconds to wait after each page loads. Needs JS rendering."
+          },
+          "waitFor": {
+            "type": "string",
+            "description": "CSS selector to wait for on each page. Needs JS rendering."
+          },
+          "blockResources": {
+            "type": "boolean",
+            "description": "Whether to block images and stylesheets."
+          },
+          "blockAds": {
+            "type": "boolean",
+            "description": "Whether to block ads."
+          },
+          "blockUrls": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Parts of URLs to block."
+          },
+          "jsScenario": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": {}
+            },
+            "description": "Actions to run on each page, in the format of the Web Scraping API."
+          }
+        },
+        "required": [
+          "url"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_web_scraping_map_mapWebsite",
+      "title": "web_scraping_map: GET /",
+      "description": "Map a Website\n\nLists the URLs of a website in one fast call, from its robots.txt, sitemaps and the links of the given page. Use it to find which pages a site has before scraping them (contact page, pricing, docs, products), with `search` to keep only URLs or titles that contain a word. It does not return page content, so use the crawl or the web scraping tool for content. It reads only the given page and the sitemaps unless `maxDepth` is set; set it only when the site has no useful sitemap, together with `limit` and `search`, because it takes up to 5 minutes, costs 1 to 15 credits per opened page on top of the 10 of the map, and pages of one site mostly repeat the same links. Mapping a section page as the `url` is usually better. Set `limit` to the number of URLs you need (100 is a good start), because the default returns up to 5000. A large site is cut at `limit`, and `requestMetadata.warning` says so.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The website or page to map, or the address of one of its sitemaps to read only that file. A bare domain gets `https://`."
+          },
+          "search": {
+            "type": "string",
+            "description": "Keeps only the URLs whose address or title contains this text, in any letter case. With `maxDepth` only these links are followed."
+          },
+          "includeSubdomains": {
+            "type": "boolean",
+            "description": "Whether to return URLs on the subdomains of the website too."
+          },
+          "ignoreSitemap": {
+            "type": "boolean",
+            "description": "Whether to skip robots.txt and the sitemaps and use only the links of pages."
+          },
+          "limit": {
+            "type": "number",
+            "description": "The most URLs to return."
+          },
+          "maxDepth": {
+            "type": "number",
+            "description": "How many links away from the start page to open pages and collect their links too. `0` turns this off, and most sites do not need it, because their sitemaps already list the pages.\n\nIt makes the call slower, up to 5 minutes, and may add little, since the pages of a site often repeat the same menu and footer links. At most 100 linked pages are opened, so a large site is not covered in full.\n\nPages are opened as the Web Scraping API opens them with `autoMode`, and each costs the same as there: 1, 5, 10 or 15 credits, depending on what it took to open it, on top of the 10 credits of the map. A page the site answers with an error, such as 404, is charged too. Pages we could not open are free. When the credits run out, the call stops and returns the URLs found so far.\n\nAlways set `limit` with it: the call stops when the limit is reached. To control which pages are opened, set `search`, and only matching links are followed, or map several sections of the site with their own start URLs.\n"
+          },
+          "proxyCountry": {
+            "type": "string",
+            "enum": [
+              "US",
+              "UK",
+              "DE",
+              "IE",
+              "FR",
+              "IT",
+              "SE",
+              "BR",
+              "CA",
+              "JP",
+              "SG",
+              "IN",
+              "ID",
+              "IL"
+            ],
+            "description": "Optional proxy country code."
+          }
+        },
+        "required": [
+          "url"
+        ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
       },
