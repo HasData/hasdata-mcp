@@ -3,7 +3,7 @@
 # HasData MCP Server
 
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1?style=flat-square)](https://modelcontextprotocol.io)
-[![Tools](https://img.shields.io/badge/Tools-105-10b981?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/Tools-114-10b981?style=flat-square)](#tools)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-0ea5e9?style=flat-square)](https://mcp.hasdata.com/mcp)
 [![hasdata-mcp MCP server](https://glama.ai/mcp/servers/HasData/hasdata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/hasdata-mcp)
 [![MCP Badge](https://lobehub.com/badge/mcp/hasdata-hasdata-mcp)](https://lobehub.com/mcp/hasdata-hasdata-mcp)
@@ -141,6 +141,10 @@ Tools across search, e-commerce, maps, travel, real estate, jobs, social, and mo
 | Tool | Description |
 |---|---|
 | `web_scraping_web_scraping` | Scrape any URL with optional parameters |
+| `web_scraping_map` | List the URLs of a website from its sitemaps and links |
+| `web_scraping_crawl_startCrawl` | Start a background crawl of a website, up to a page limit you set |
+| `web_scraping_crawl_getCrawl` | Status of a crawl and its pages with their content, a portion at a time |
+| `web_scraping_crawl_cancelCrawl` | Stop a running crawl and keep the pages it has scraped |
 
 Standalone server for this group: [web-scraping-mcp](https://github.com/HasData/web-scraping-mcp).
 
@@ -171,7 +175,9 @@ Standalone server for this group: [web-scraping-mcp](https://github.com/HasData/
 | `google_finance_finance` | Google Finance quote by ticker |
 | `google_travel_flights` | Google Flights results |
 | `google_travel_flights_deals` | Flight deals from a plain-language trip description |
+| `google_travel_flights_calendar` | Flight prices for a whole range of travel dates |
 | `google_travel_hotels` | Google Hotels results |
+| `google_travel_hotels_calendar` | Prices of one hotel for a range of check-in dates |
 
 Standalone servers for this group: [google-search-mcp](https://github.com/HasData/google-search-mcp) (all `google_serp_*` tools), [google-images-mcp](https://github.com/HasData/google-images-mcp), [google-maps-mcp](https://github.com/HasData/google-maps-mcp), [google-scholar-mcp](https://github.com/HasData/google-scholar-mcp), [google-trends-mcp](https://github.com/HasData/google-trends-mcp), [google-flights-mcp](https://github.com/HasData/google-flights-mcp), [google-flights-deals-mcp](https://github.com/HasData/google-flights-deals-mcp), [google-hotels-mcp](https://github.com/HasData/google-hotels-mcp).
 
@@ -182,6 +188,7 @@ Standalone servers for this group: [google-search-mcp](https://github.com/HasDat
 | `bing_serp` | Bing Search results |
 | `duckduckgo_serp` | DuckDuckGo Search results |
 | `baidu_serp` | Baidu Search results |
+| `naver_serp` | Naver Search results |
 
 Standalone servers for this group: [bing-mcp](https://github.com/HasData/bing-mcp), [duckduckgo-mcp](https://github.com/HasData/duckduckgo-mcp), [baidu-mcp](https://github.com/HasData/baidu-mcp).
 
@@ -279,6 +286,8 @@ Standalone server for this group: [trustpilot-mcp](https://github.com/HasData/tr
 | `facebook_reel` | One Facebook Reel with its exact view count |
 | `instagram_profile` | Instagram public profile details |
 | `instagram_posts` | Instagram public account posts |
+| `instagram_post` | One Instagram post or reel by URL or shortcode |
+| `instagram_audio` | An Instagram sound with the reels that use it |
 | `instagram_reels` | Instagram public account reels |
 | `instagram_comments` | Comments on an Instagram post |
 | `instagram_popular` | Popular Instagram Reels for a keyword or hashtag |
@@ -347,7 +356,7 @@ The server ships 20 prompts, ready-made workflows a client can offer instead of 
 | `yelp_reputation` | Pull a business's rating and recent review themes. |
 | `google_flights` | Compare flight options between two airports. |
 
-Alongside them the server exposes 183 resources, one per parameter whose accepted values are a fixed list, across 39 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
+Alongside them the server exposes 189 resources, one per parameter whose accepted values are a fixed list, across 39 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
 
 | Service | Parameters with a fixed list |
 | --- | ---: |
@@ -371,21 +380,21 @@ Alongside them the server exposes 183 resources, one per parameter whose accepte
 | `google_scholar` | 4 |
 | `google_travel_flights` | 4 |
 | `indeed` | 4 |
+| `naver` | 4 |
 | `google_travel_flights_deals` | 3 |
 | `monitoring` | 3 |
 | `walmart` | 3 |
+| `web_scraping` | 3 |
 | `google_finance` | 2 |
+| `google_travel_flights_calendar` | 2 |
 | `tiktok` | 2 |
-| `web_scraping` | 2 |
+| `tiktok_shop` | 2 |
 | `yellowpages` | 2 |
 | `yelp` | 2 |
 | `facebook` | 1 |
 | `google_travel_hotels` | 1 |
 | `skyscanner_flights` | 1 |
 | `skyscanner_hotels` | 1 |
-| `tiktok_shop` | 1 |
-| `tiktok_shop_search` | 1 |
-| `tiktok_shop_store` | 1 |
 | `walmart_reviews` | 1 |
 | `walmart_search` | 1 |
 | `youtube_comments` | 1 |
