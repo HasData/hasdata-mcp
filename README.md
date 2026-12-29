@@ -489,4 +489,4 @@ See [Credits and Concurrency](https://hasdata.com/prices?utm_source=github&utm_m
 - [HasData API Docs](https://docs.hasdata.com/mcp-server/?utm_source=github&utm_medium=syndication&utm_campaign=mcp&utm_content=hasdata-mcp-readme)
 - [Dashboard](https://app.hasdata.com?utm_source=github&utm_medium=syndication&utm_campaign=mcp&utm_content=hasdata-mcp-readme)
 - [support@hasdata.com](mailto:support@hasdata.com)
-- [Discord](https://discord.com/invite/kckPcEdGWs) 
+- [Discord](https://hasdata.com/join-discord) 
