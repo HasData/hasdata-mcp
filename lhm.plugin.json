@@ -673,6 +673,132 @@
       "mimeType": "application/json"
     },
     {
+      "name": "ebay_product_domain",
+      "title": "ebay_product: allowed domain values",
+      "uri": "hasdata://ebay_product/domain",
+      "description": "All 11 accepted values of `domain` (eBay site to open the listing on; sets the language, currency and delivery country.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_reviews_domain",
+      "title": "ebay_reviews: allowed domain values",
+      "uri": "hasdata://ebay_reviews/domain",
+      "description": "All 3 accepted values of `domain` (eBay site to read the reviews on; sets the language of dates and conditions.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_condition",
+      "title": "ebay: allowed condition values",
+      "uri": "hasdata://ebay/condition",
+      "description": "All 3 accepted values of `condition` (Condition of the item the reviewer bought.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_reviews_sort",
+      "title": "ebay_reviews: allowed sort values",
+      "uri": "hasdata://ebay_reviews/sort",
+      "description": "All 4 accepted values of `sort` (Order of the reviews.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_search_domain",
+      "title": "ebay_search: allowed domain values",
+      "uri": "hasdata://ebay_search/domain",
+      "description": "All 11 accepted values of `domain` (eBay site to search; sets the country, language and currency of the results.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_search_sort",
+      "title": "ebay_search: allowed sort values",
+      "uri": "hasdata://ebay_search/sort",
+      "description": "All 5 accepted values of `sort` (Order of the results.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_search_resultsPerPage",
+      "title": "ebay_search: allowed resultsPerPage values",
+      "uri": "hasdata://ebay_search/resultsPerPage",
+      "description": "All 3 accepted values of `resultsPerPage` (Number of results per page.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_search_condition__",
+      "title": "ebay_search: allowed condition__ values",
+      "uri": "hasdata://ebay_search/condition__",
+      "description": "All 5 accepted values of `condition__` (Item conditions to include.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_search_buyingFormat",
+      "title": "ebay_search: allowed buyingFormat values",
+      "uri": "hasdata://ebay_search/buyingFormat",
+      "description": "All 3 accepted values of `buyingFormat` (How the item is sold.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_showOnly__",
+      "title": "ebay: allowed showOnly__ values",
+      "uri": "hasdata://ebay/showOnly__",
+      "description": "All 10 accepted values of `showOnly__` (Listings must match every selected option; `dealsAndSavings` is available only on www.ebay.com, www.ebay.co.uk and www.ebay.de, `authenticityGuarantee` only on those three, www.ebay.fr and www.ebay.it.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_itemLocation",
+      "title": "ebay: allowed itemLocation values",
+      "uri": "hasdata://ebay/itemLocation",
+      "description": "All 3 accepted values of `itemLocation` (Where the item is located, `regional` means North America or the European Union depending on the site.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_itemCountry",
+      "title": "ebay: allowed itemCountry values",
+      "uri": "hasdata://ebay/itemCountry",
+      "description": "All 214 accepted values of `itemCountry` (Country the item is located in; overrides `itemLocation`.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_sellerType",
+      "title": "ebay: allowed sellerType values",
+      "uri": "hasdata://ebay/sellerType",
+      "description": "All 2 accepted values of `sellerType` (What `sellerId` is, a username or a store name.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_seller_domain",
+      "title": "ebay_seller: allowed domain values",
+      "uri": "hasdata://ebay_seller/domain",
+      "description": "All 11 accepted values of `domain` (eBay site to open the seller on; sets the language, currency and delivery country.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_seller_condition__",
+      "title": "ebay_seller: allowed condition__ values",
+      "uri": "hasdata://ebay_seller/condition__",
+      "description": "All 3 accepted values of `condition__` (Item conditions to include.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_seller_buyingFormat",
+      "title": "ebay_seller: allowed buyingFormat values",
+      "uri": "hasdata://ebay_seller/buyingFormat",
+      "description": "All 2 accepted values of `buyingFormat` (How the item is sold.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_seller_sort",
+      "title": "ebay_seller: allowed sort values",
+      "uri": "hasdata://ebay_seller/sort",
+      "description": "All 5 accepted values of `sort` (Order of the products.)",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "ebay_seller_resultsPerPage",
+      "title": "ebay_seller: allowed resultsPerPage values",
+      "uri": "hasdata://ebay_seller/resultsPerPage",
+      "description": "All 3 accepted values of `resultsPerPage` (Number of results per page.)",
+      "mimeType": "application/json"
+    },
+    {
       "name": "facebook_language",
       "title": "facebook: allowed language values",
       "uri": "hasdata://facebook/language",
@@ -3326,6 +3452,417 @@
             "description": "Opaque token returned in each response as `nextPageToken`. Pass it back (in place of `q`) to fetch the next page of results. It carries a pre-signed page URL bound to the original request's session, so it must be used as-is and cannot be constructed manually. Absent when there are no further pages.\n"
           }
         },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_ebay_product_getProduct",
+      "title": "ebay_product: GET /",
+      "description": "Get eBay Product\n\nReturns one listing of ebay.com or another eBay country site by `productId`, for price tracking, product research and seller checks. Take `productId` from the eBay Search API or from the listing url, the number after `/itm/`. A listing with variants has all of them with their own prices in `variantCombinations`; send back a `variationId` from there to get the page of that variant. An ended listing still opens, `product.status` is `ended` then and the price is often missing, so check the status first. Texts such as `condition` or `shipping` follow the language of the site chosen in `domain`.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string",
+            "description": "eBay item number, the digits after `/itm/` in the listing url."
+          },
+          "variationId": {
+            "type": "string",
+            "description": "Variant to select, listed in `variantCombinations` of the response."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.ebay.com",
+              "www.ebay.co.uk",
+              "www.ebay.de",
+              "www.ebay.ch",
+              "www.ebay.fr",
+              "www.ebay.it",
+              "www.ebay.es",
+              "www.ebay.nl",
+              "www.benl.ebay.be",
+              "www.befr.ebay.be",
+              "www.ebay.pl"
+            ],
+            "description": "eBay site to open the listing on; sets the language, currency and delivery country."
+          }
+        },
+        "required": [
+          "productId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_ebay_reviews_getProductReviews",
+      "title": "ebay_reviews: GET /",
+      "description": "Get eBay Product Reviews\n\nReturns the reviews buyers left for one product of the eBay catalog, for review mining, sentiment analysis and product comparison. The reviews belong to the catalog product and not to one listing, so it takes an `epid`, not the item number after `/itm/`; take it from `epid` in the eBay Search API response, not every listing has one. With `condition` set, aggregate ratings cover only that condition. `searchInformation.totalResults` is how many reviews match the request, `product.ratingsCount` is higher because many buyers rate without writing. Reviews with `highlight` are featured by eBay and open the first page whatever the `sort`. Reviews of sellers come from the eBay Product API.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "epid": {
+            "type": "string",
+            "description": "eBay catalog product ID (ePID), `epid` in the eBay Search API response or the digits after `/p/` in the product url."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.ebay.com",
+              "www.ebay.co.uk",
+              "www.ebay.de"
+            ],
+            "description": "eBay site to read the reviews on; sets the language of dates and conditions."
+          },
+          "q": {
+            "type": "string",
+            "description": "Text to find in the reviews."
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "new",
+              "refurbished",
+              "used"
+            ],
+            "description": "Condition of the item the reviewer bought."
+          },
+          "sort": {
+            "type": "string",
+            "enum": [
+              "mostRelevant",
+              "mostRecent",
+              "highestRated",
+              "lowestRated"
+            ],
+            "description": "Order of the reviews."
+          },
+          "page": {
+            "type": "number",
+            "description": "Page of reviews, ten reviews a page."
+          }
+        },
+        "required": [
+          "epid"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_ebay_search_getSearchResults",
+      "title": "ebay_search: GET /",
+      "description": "Get eBay Search Results\n\nSearches listings of ebay.com or another eBay country site by keyword or category, for price research, assortment tracking and seller monitoring. To filter by brand, size or another item attribute, first search without `facet` and send back a `facet` value from the `facets` block together with the `categoryId` of that facet, without the category eBay matches sizes loosely. eBay corrects misspelled queries by itself, `searchInformation.correctedQuery` tells when it did. Listings that match only a part of the query come separately in `partialMatchResults`, do not treat them as exact matches. Category ids, facets, currency and texts such as `condition` or `shipping` follow the site chosen in `domain`, so write `q` in its language and take ids and facets from a response of the same site.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "Search term; optional when `categoryId` is set."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.ebay.com",
+              "www.ebay.co.uk",
+              "www.ebay.de",
+              "www.ebay.ch",
+              "www.ebay.fr",
+              "www.ebay.it",
+              "www.ebay.es",
+              "www.ebay.nl",
+              "www.benl.ebay.be",
+              "www.befr.ebay.be",
+              "www.ebay.pl"
+            ],
+            "description": "eBay site to search; sets the country, language and currency of the results."
+          },
+          "categoryId": {
+            "type": "string",
+            "description": "eBay category id, listed in `categories` of the response; a top-level one also needs `q` or a filter."
+          },
+          "sort": {
+            "type": "string",
+            "enum": [
+              "bestMatch",
+              "endingSoonest",
+              "newlyListed",
+              "priceLowToHigh",
+              "priceHighToLow"
+            ],
+            "description": "Order of the results."
+          },
+          "exactSpelling": {
+            "type": "boolean",
+            "description": "Search the query as typed, without eBay adding results for a corrected spelling."
+          },
+          "page": {
+            "type": "number",
+            "description": "Page of results."
+          },
+          "resultsPerPage": {
+            "type": "string",
+            "enum": [
+              "60",
+              "120",
+              "240"
+            ],
+            "description": "Number of results per page."
+          },
+          "minPrice": {
+            "type": "number",
+            "description": "Lowest item price in the currency of the site."
+          },
+          "maxPrice": {
+            "type": "number",
+            "description": "Highest item price in the currency of the site."
+          },
+          "condition__": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "new",
+                "openBox",
+                "refurbished",
+                "used",
+                "forParts"
+              ]
+            },
+            "description": "Item conditions to include."
+          },
+          "buyingFormat": {
+            "type": "string",
+            "enum": [
+              "auction",
+              "buyItNow",
+              "acceptsOffers"
+            ],
+            "description": "How the item is sold."
+          },
+          "showOnly__": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "freeShipping",
+                "freeReturns",
+                "returnsAccepted",
+                "authorizedSeller",
+                "dealsAndSavings",
+                "saleItems",
+                "lots",
+                "charity",
+                "authenticityGuarantee",
+                "localPickup"
+              ]
+            },
+            "description": "Listings must match every selected option; `dealsAndSavings` is available only on www.ebay.com, www.ebay.co.uk and www.ebay.de, `authenticityGuarantee` only on those three, www.ebay.fr and www.ebay.it."
+          },
+          "itemLocation": {
+            "type": "string",
+            "enum": [
+              "domestic",
+              "regional",
+              "worldwide"
+            ],
+            "description": "Where the item is located, `regional` means North America or the European Union depending on the site."
+          },
+          "itemCountry": {
+            "type": "string",
+            "description": "Country the item is located in; overrides `itemLocation`. Provide one exact documented value (214 allowed), e.g. `ad`, `ae`."
+          },
+          "postalCode": {
+            "type": "string",
+            "description": "Postal code to deliver to, in the country of the site; affects shipping cost and delivery time."
+          },
+          "includeSellers": {
+            "type": "string",
+            "description": "Comma-separated seller usernames to return items from, up to 10."
+          },
+          "excludeSellers": {
+            "type": "string",
+            "description": "Comma-separated seller usernames to hide items of, up to 10; ignored when `includeSellers` is set."
+          },
+          "facet": {
+            "type": "string",
+            "description": "Item filters as `name:value`, one per line, listed in `facets` of the response."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "_meta": {
+        "securitySchemes": [
+          {
+            "type": "oauth2",
+            "scopes": [
+              "mcp:tools"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "hasdata_ebay_seller_getSeller",
+      "title": "ebay_seller: GET /",
+      "description": "Get eBay Seller\n\nReturns one eBay seller with a page of the products they sell, for competitor monitoring, assortment tracking and seller checks. A username and a store name are different ids of the same seller, and by default `sellerId` is a username, so set `sellerType` to `store` when it comes from a `/str/` url or from `storeName`. Only stores have categories, either their own or those of eBay; send back `storeCategoryId` or `categoryId`, whichever the `categories` block has. To search the products of a seller by keyword, use the eBay Search API with `includeSellers`.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sellerId": {
+            "type": "string",
+            "description": "eBay username, `seller.username` in the eBay Search and Product API responses, or the store name after `/str/` in the store url."
+          },
+          "sellerType": {
+            "type": "string",
+            "enum": [
+              "user",
+              "store"
+            ],
+            "description": "What `sellerId` is, a username or a store name."
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "www.ebay.com",
+              "www.ebay.co.uk",
+              "www.ebay.de",
+              "www.ebay.ch",
+              "www.ebay.fr",
+              "www.ebay.it",
+              "www.ebay.es",
+              "www.ebay.nl",
+              "www.benl.ebay.be",
+              "www.befr.ebay.be",
+              "www.ebay.pl"
+            ],
+            "description": "eBay site to open the seller on; sets the language, currency and delivery country."
+          },
+          "storeCategoryId": {
+            "type": "string",
+            "description": "Category of the store's own, `storeCategoryId` in `categories` of the response."
+          },
+          "categoryId": {
+            "type": "string",
+            "description": "eBay category, `categoryId` in `categories` of the response."
+          },
+          "condition__": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "new",
+                "used",
+                "notSpecified"
+              ]
+            },
+            "description": "Item conditions to include."
+          },
+          "buyingFormat": {
+            "type": "string",
+            "enum": [
+              "auction",
+              "buyItNow"
+            ],
+            "description": "How the item is sold."
+          },
+          "freeShipping": {
+            "type": "boolean",
+            "description": "Only items with free shipping."
+          },
+          "sort": {
+            "type": "string",
+            "enum": [
+              "bestMatch",
+              "endingSoonest",
+              "newlyListed",
+              "priceLowToHigh",
+              "priceHighToLow"
+            ],
+            "description": "Order of the products."
+          },
+          "page": {
+            "type": "number",
+            "description": "Page of results."
+          },
+          "resultsPerPage": {
+            "type": "string",
+            "enum": [
+              "24",
+              "48",
+              "72"
+            ],
+            "description": "Number of results per page."
+          }
+        },
+        "required": [
+          "sellerId"
+        ],
         "additionalProperties": false,
         "$schema": "http://json-schema.org/draft-07/schema#"
       },
@@ -10160,7 +10697,7 @@
             "items": {
               "type": "string"
             },
-            "description": "Never follow the links whose path matches one of these patterns. Wins over `includePaths`."
+            "description": "Never follow the links whose path matches one of these patterns. Wins over `includePaths`. The crawl also reads PDF and Office documents; `*.pdf` leaves out the PDF files."
           },
           "includeSubdomains": {
             "type": "boolean",
@@ -10266,7 +10803,7 @@
           },
           "extractMeta": {
             "type": "boolean",
-            "description": "Whether to return the meta tags of each page."
+            "description": "Whether to return the title, description, language, canonical URL, OpenGraph and Twitter tags and parsed JSON-LD of each page in `metadata`."
           },
           "includeOnlyTags": {
             "type": "array",
@@ -10427,13 +10964,13 @@
     {
       "name": "hasdata_web_scraping_web_scraping_scrapeWebPage",
       "title": "web_scraping_web_scraping: POST /",
-      "description": "Scrape Web Page\n\nUniversal web scraper that fetches any public URL through managed proxies (datacenter or residential, geo-targeted) with optional JS rendering, custom headers, wait conditions, jsScenario actions (click, scroll, fill, waitFor), screenshots, resource/ad/URL blocking (these require JS rendering), and extractRules/aiExtractRules for LLM-driven structured extraction. Returns HTML, text, markdown, and/or JSON along with status code, extracted emails and links, CSS-selector extractions, and AI-structured fields per schema. Use as a fallback/universal fetcher for sites without a dedicated API, for scraping JS-heavy SPAs, capturing screenshots, or producing clean markdown/structured JSON to feed downstream parsers, RAG pipelines, or data warehouses.",
+      "description": "Scrape Web Page\n\nUniversal web scraper that fetches any public URL (web pages, and PDF, Word, Excel and PowerPoint files as text) through managed proxies (datacenter or residential, geo-targeted) with optional JS rendering, custom headers, wait conditions, jsScenario actions (click, scroll, fill, waitFor), screenshots, resource/ad/URL blocking (these require JS rendering), and extractRules/aiExtractRules for LLM-driven structured extraction. Returns HTML, text, markdown, and/or JSON along with status code, extracted emails and links, page metadata (OpenGraph, JSON-LD), CSS-selector extractions, and AI-structured fields per schema. Use as a fallback/universal fetcher for sites without a dedicated API, for scraping JS-heavy SPAs, capturing screenshots, or producing clean markdown/structured JSON to feed downstream parsers, RAG pipelines, or data warehouses.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "url": {
             "type": "string",
-            "description": "The URL of the web page to scrape."
+            "description": "The URL of the web page to scrape. A PDF, Word, Excel, PowerPoint, OpenDocument or RTF file is returned as its text."
           },
           "headers": {
             "type": "object",
@@ -10523,6 +11060,10 @@
           "extractLinks": {
             "type": "boolean",
             "description": "Extract links from the page."
+          },
+          "extractMeta": {
+            "type": "boolean",
+            "description": "Return the page's title, description, language, canonical URL, OpenGraph and Twitter tags and parsed JSON-LD in `metadata`."
           },
           "includeOnlyTags": {
             "type": "array",

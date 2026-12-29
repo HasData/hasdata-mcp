@@ -3,7 +3,7 @@
 # HasData MCP Server
 
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1?style=flat-square)](https://modelcontextprotocol.io)
-[![Tools](https://img.shields.io/badge/Tools-114-10b981?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/Tools-118-10b981?style=flat-square)](#tools)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-0ea5e9?style=flat-square)](https://mcp.hasdata.com/mcp)
 [![hasdata-mcp MCP server](https://glama.ai/mcp/servers/HasData/hasdata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/hasdata-mcp)
 [![MCP Badge](https://lobehub.com/badge/mcp/hasdata-hasdata-mcp)](https://lobehub.com/mcp/hasdata-hasdata-mcp)
@@ -214,6 +214,10 @@ Standalone server for this group: [chatgpt-mcp](https://github.com/HasData/chatg
 | `amazon_product` | Amazon product details by ASIN |
 | `amazon_seller` | Amazon seller storefront profile |
 | `amazon_seller_products` | Amazon seller catalog products |
+| `ebay_search` | eBay search results |
+| `ebay_product` | eBay listing details by item number |
+| `ebay_seller` | eBay seller with their listings |
+| `ebay_reviews` | eBay product reviews |
 | `walmart_search` | Walmart search results |
 | `walmart_product` | Walmart product details |
 | `walmart_reviews` | Walmart product reviews |
@@ -360,7 +364,7 @@ The server ships 20 prompts, ready-made workflows a client can offer instead of 
 | `yelp_reputation` | Pull a business's rating and recent review themes. |
 | `google_flights` | Compare flight options between two airports. |
 
-Alongside them the server exposes 189 resources, one per parameter whose accepted values are a fixed list, across 39 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
+Alongside them the server exposes 207 resources, one per parameter whose accepted values are a fixed list, across 44 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
 
 | Service | Parameters with a fixed list |
 | --- | ---: |
@@ -376,6 +380,9 @@ Alongside them the server exposes 189 resources, one per parameter whose accepte
 | `trustpilot` | 6 |
 | `bing` | 5 |
 | `duckduckgo` | 5 |
+| `ebay` | 5 |
+| `ebay_search` | 5 |
+| `ebay_seller` | 5 |
 | `google_images` | 5 |
 | `google_trends` | 5 |
 | `amazon` | 4 |
@@ -389,12 +396,14 @@ Alongside them the server exposes 189 resources, one per parameter whose accepte
 | `monitoring` | 3 |
 | `walmart` | 3 |
 | `web_scraping` | 3 |
+| `ebay_reviews` | 2 |
 | `google_finance` | 2 |
 | `google_travel_flights_calendar` | 2 |
 | `tiktok` | 2 |
 | `tiktok_shop` | 2 |
 | `yellowpages` | 2 |
 | `yelp` | 2 |
+| `ebay_product` | 1 |
 | `facebook` | 1 |
 | `google_travel_hotels` | 1 |
 | `skyscanner_flights` | 1 |
