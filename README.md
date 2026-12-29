@@ -10,6 +10,10 @@
 
 [Model Context Protocol server](https://hasdata.com/integrations/mcp?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-mcp&utm_content=readme-intro) for [HasData](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=mcp&utm_content=hasdata-mcp-readme) scraping and search APIs. Connect any MCP-compatible AI client to ready-to-use data tools across search, e-commerce, maps, travel, real estate, jobs and social, or pick a single site from the [standalone servers](#one-site-per-server).
 
+HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-mcp&utm_content=readme-link) under one key. This server exposes them to MCP clients as tools that run under your HasData account.
+
+[Create a HasData account](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-mcp&utm_content=readme-link) · [MCP server documentation](https://docs.hasdata.com/mcp-server?utm_source=github&utm_medium=syndication&utm_campaign=hasdata-mcp&utm_content=readme-link)
+
 ---
 
 ## Quick Start
