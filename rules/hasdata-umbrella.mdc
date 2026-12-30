@@ -5,15 +5,15 @@ alwaysApply: false
 
 # HasData through one endpoint
 
-`https://mcp.hasdata.com/mcp` exposes every HasData tool at once, 63 of them, across search, e-commerce, maps, travel, real estate, jobs and social. Authentication is an `x-api-key` header or OAuth 2.1.
+`https://mcp.hasdata.com/mcp` exposes every HasData tool at once, across search, e-commerce, maps, travel, real estate, jobs and social. Authentication is an `x-api-key` header or OAuth 2.1.
 
 ## Narrow the surface before you connect
 
-`?apis=` filters the endpoint to the services you actually need. `?apis=amazon` returns five tools instead of sixty-three, and several services combine either comma-separated or by repeating the parameter, so `?apis=amazon,walmart` and `?apis=amazon&apis=walmart` both return eight.
+`?apis=` filters the endpoint to the services you actually need. `?apis=amazon` returns four tools instead of the full list, and several services combine either comma-separated or by repeating the parameter, so `?apis=amazon,walmart` and `?apis=amazon&apis=walmart` both return seven.
 
 An unknown service name is an error rather than an empty list, so a typo fails loudly.
 
-Filtering is worth doing. A model choosing among sixty-three similarly shaped tools picks wrong more often than one choosing among five, and every tool description sits in the context window whether or not it gets called.
+Filtering is worth doing. A model choosing among more than a hundred similarly shaped tools picks wrong more often than one choosing among four, and every tool description sits in the context window whether or not it gets called.
 
 ## Tool names say where a tool lives
 
@@ -29,5 +29,6 @@ Read the per-service rule when you work with a particular site. The traps are sp
 
 ## Prompts and resources
 
-
 Ready-made prompts cover the usual workflows. Offer one of those before composing a tool call by hand.
+
+Resources list the accepted values of every parameter that takes a fixed list, one per parameter as `hasdata://<service>/<parameter>`. Read one before guessing a value; reading costs no credits.

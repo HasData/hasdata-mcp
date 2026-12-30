@@ -3,7 +3,7 @@
 # HasData MCP Server
 
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1?style=flat-square)](https://modelcontextprotocol.io)
-[![Tools](https://img.shields.io/badge/Tools-118-10b981?style=flat-square)](#tools)
+[![Tools](https://img.shields.io/badge/Tools-120-10b981?style=flat-square)](#tools)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-0ea5e9?style=flat-square)](https://mcp.hasdata.com/mcp)
 [![hasdata-mcp MCP server](https://glama.ai/mcp/servers/HasData/hasdata-mcp/badges/score.svg)](https://glama.ai/mcp/servers/HasData/hasdata-mcp)
 [![MCP Badge](https://lobehub.com/badge/mcp/hasdata-hasdata-mcp)](https://lobehub.com/mcp/hasdata-hasdata-mcp)
@@ -29,16 +29,16 @@ Two ways to authenticate:
 https://mcp.hasdata.com/mcp
 ```
 
-You'll be prompted to sign in with OAuth. Prefer an API key? Add to `claude_desktop_config.json` instead:
+You'll be prompted to sign in with OAuth. Prefer an API key? Claude Desktop loads only local (stdio) servers from `claude_desktop_config.json`, so it reaches the remote server through the [mcp-remote](https://www.npmjs.com/package/mcp-remote) launcher:
 
 ```json
 {
   "mcpServers": {
     "hasdata": {
-      "type": "http",
-      "url": "https://mcp.hasdata.com/mcp",
-      "headers": {
-        "x-api-key": "<your-api-key>"
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.hasdata.com/mcp", "--header", "x-api-key:${HASDATA_API_KEY}"],
+      "env": {
+        "HASDATA_API_KEY": "<your-api-key>"
       }
     }
   }
@@ -109,7 +109,7 @@ Need fewer tools in your client? Limit the exposed APIs with the `apis` query pa
 ```
 "Find the cheapest flights from NYC to London next month and compare prices."
 "Monitor iPhone 16 prices on Amazon across the last 7 days."
-"Pull all 5-star reviews for this product ASIN and summarize the common themes."
+"Pull the 1-star reviews for this Walmart product and summarize the common complaints."
 "Get me all software engineer job postings in Berlin from Indeed and Glassdoor."
 "Find the top-rated Italian restaurants in Chicago using Google Maps."
 "What are people searching for related to 'AI agents' on Google Trends this week?"
@@ -238,6 +238,8 @@ Standalone servers for this group: [amazon-mcp](https://github.com/HasData/amazo
 | `zillow_property` | Zillow property details |
 | `redfin_listing` | Redfin listing search |
 | `redfin_property` | Redfin property details |
+| `realtor_listing` | Realtor.com listing search |
+| `realtor_property` | Realtor.com property details |
 
 Standalone servers for this group: [zillow-mcp](https://github.com/HasData/zillow-mcp), [redfin-mcp](https://github.com/HasData/redfin-mcp).
 
@@ -364,7 +366,7 @@ The server ships 20 prompts, ready-made workflows a client can offer instead of 
 | `yelp_reputation` | Pull a business's rating and recent review themes. |
 | `google_flights` | Compare flight options between two airports. |
 
-Alongside them the server exposes 207 resources, one per parameter whose accepted values are a fixed list, across 44 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
+Alongside them the server exposes 211 resources, one per parameter whose accepted values are a fixed list, across 45 services. Reading one is cheaper than learning the vocabulary from a rejected call, and it costs no credits. Each URI is `hasdata://<service>/<parameter>`, and `resources/list` returns the current set.
 
 | Service | Parameters with a fixed list |
 | --- | ---: |
@@ -392,6 +394,7 @@ Alongside them the server exposes 207 resources, one per parameter whose accepte
 | `google_travel_flights` | 4 |
 | `indeed` | 4 |
 | `naver` | 4 |
+| `realtor` | 4 |
 | `google_travel_flights_deals` | 3 |
 | `monitoring` | 3 |
 | `walmart` | 3 |
@@ -489,7 +492,7 @@ A few things worth knowing before you start:
 ## Billing
 
 Each tool call uses HasData credits the same way a direct API call would.
-See [Credits and Concurrency](https://hasdata.com/prices?utm_source=github&utm_medium=syndication&utm_campaign=mcp&utm_content=hasdata-mcp-readme) for details.
+See [Credits and Concurrency](https://docs.hasdata.com/credits-and-concurrency?utm_source=github&utm_medium=syndication&utm_campaign=mcp&utm_content=hasdata-mcp-readme) for details.
 
 ---
 

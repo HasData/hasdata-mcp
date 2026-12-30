@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "x-api-key",
-          "description": "HasData API key from app.hasdata.com (optional when the client signs in with OAuth). Free trial, no card.",
+          "description": "HasData API key from app.hasdata.com (optional when the client signs in with OAuth). 1,000 free credits a month, no card.",
           "isRequired": false,
           "isSecret": true
         }
